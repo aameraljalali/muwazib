@@ -1,0 +1,3269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>تطبيق مُواظِب | تتبع العادات الجماعية</title>
+
+    <!-- PWA & Mobile App Meta Tags (iOS & Android Standalone App Mode) -->
+    <meta name="theme-color" id="metaThemeColor" content="#10b981">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="مُواظِب">
+    <meta name="application-name" content="مُواظِب">
+    <link rel="manifest" id="pwaManifestLink" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEUakG1nuJ8MjWcAnVo4oYIekW8AbVRMqo6t3M5xwqnn9vI7o4MDelcDfFk8nYEDeVcEi2IDg1z8/f0DfFgDkmZHp4rX7OUAAACKxrQilnO43NEIiWIalnHG49sLlGpIp4tMQvZLAAAAIHRSTlOe+1kJg+0Ob///5v9X136A/P3+/v1z/gD+pP3ZsfvQ/rhuihgAAAGNSURBVHjadZOLcoQgDEWD7321CaDoIvr/f9kgAd1Om5l1djzHm4AIrnZ1tdmj8KN81TGE2mX8iyNaX7kaXGX/4USIFSecXKRTJaQaIHP+rc3I1SxoSwbAVnjTwxZvb8vYCCdsIfOtX3O4xXVcD84Fwtcx0ThZLDYuAj+f+TBkA7AIHN1LOoWJ0vw4FoGbwmrTg0YpU+bHJMSF97TPdNxXtzg7mnk3KQLi1Mtig34wmCetp5lBqydcF8xCs1mtFVnGsSZrdq2xbbLA8+CkdzNoqcDCRDTSh/B46FKP2IJ65uYUWnUKKgvmIqhwCkFJiyTYxrMwpwHToDMneGBu8jJFGKx9J0HzTmUh9hDhZq1Kwh2PDkngrb4X4SZCCpAEHLUIvNnSIgWIQJcllqUacxH29z0Mb64Q4nUI9/d+FXjToQJKoYa3rwIjBV7OB2IzLj6+Hh8PLQl/8bEnOZ+Iy1c89l+Lp8zpG+p8fA9F/phSHX96F+MXNeZ5fLz+qlwovZ6OE2rXVe1f/PXsXOd+ALwSRNPOluBpAAAAAElFTkSuQmCC">
+    <link rel="apple-touch-icon" id="appleTouchIconLink" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAkFBMVEUWkGtjtJxZr5UCm1vX7OSz3M/R6eKMxrSj08UDi2IBaVeMyLaz2s88o4QA/wA2o4J7w64AfzgDelgVkGsDe1gDelh3xKzt9fMAqqo4noAA//8AAP8A/3+Hv7D4/PoEimIDg13+/v4DfFkEkWYAAAD4+/r///8plnbZ6uU8pYUNiGQsmXgWlG4OkmpLp4wAf38fVrKbAAAAMHRSTlOjXf8VNP79SUJdEf88fAGETwOh313M/0gD/wEBAkS4/v7+/v4AKR7+NP/Rk7HMbwKfb9poAAAMYElEQVR42u2dC5OivBKGGwHxOjrjzuz5LucQQdRBwP//7066QSVIyAV03apN1W7NxZHHlzed7gAJ7GTtfMb/XXcKWR6rWzhMSwGmrns7fmsDyc/df/G/aRZrtnCwhu/FwRHbNYJ23/g/yOP4+cwX8BQ48purDY2fUF/jBzCX4FxvLt1ZD/qdI+fxr2Ym7HRKOEro89vONVL5YcxhyLi7+Vk/q6D5C6bxizAjdhy2iN2Adndu/kLMKHaccqgOaN5ZTWV+MHPpkWmDug79dt7ByzFTjwTsaq3Qf5932UsysyY11HV+TWbqjwL1Dfo/r8tcUrv30O+vzFxSvzeh31+0D16YWZ0aLt6YvjgzY7fIB9U46L48M4/XbjWil9DuOX95Zk69qTJsKAfv6W/AzG1dGQQosXN/C2Y0yNu5gnZ32W/BzKlhNyuhjc3xy5gvEQSw7B2yThFe1PdDsmbjffGM0KZCd/OGcZ7Balk41Irl6pTlKf1qEOhSajTJEDUs/ibPVs4kSZJ9Umv4zcJZQo41X2/m0tVgOK7IKv4cikmF6x29GvT1m4Vzys24WVvDEYYXjtCPGYlX6xrgHtE93hLv8h3/FYkeLDN9btYOzaWGt797zcnwH8IaFfZKK0ycAiDL8/K3eZ7DaekE5TlA8GSy0tSbSaA3uzcwcUcLcuYgz7E8/6ssb0SMy9cZcLeXL9wnTmbPTP4Ag9jRgoy28BBkvcq6+ymXHa4fcHJSqc3k0FMObTvHeEPmxHmoEdO4+U/IjZ+SY9sxo6nBtWOukPnhj4UW8ZV7tSj/bpJZMbOQzbShGwfPnerQYD5uwLrslevcgpk3F6YWzDxikDEI2WZisTpLyZLmYgyZwymABXMe7O2Ry5at91zs/SK7x2YqaB5TTZlLmXlb9UmF4vDkkUcKQ50JOjdmdqj/O3nvFLWgXhHkZsx8eAFT5pyG6iMMkVZnEzplmREzDx9gyHzCc7p3hqoECnq71dXYTKuBCXMcr7D7JDBc9ZJRzlJU1Gwg6KadeY6RD1lwpRTwAwOd1dB3zMNZ42qRfUnN2EDQ9zoXAzNzW5wSQ2ow1Hn5iFr8ZKg1mOkMj5k/yDCIBIN0RCHWEfPJoFYq/+lTG2gNmswr9IYB87c/3vojpm1soi56Q4uXl8z8zEZbanOmfV6wN+6XYT9oceymEcBA523V9LSmwRl74x7CPtBijkQ1lX6sY/4FemwwZ07xOg3tocU0EgethUl8Hl+gtwemycxf5+h2RtBgRkMnRmP31gC6Nvt81OyMoFGnJEaBw9AeQnbPa7h9FlpBN2qMgOf8jtkk3Ei7I4qZMnbGoxV0g5nGWMOEg81LZt+Imb8YBVIbBJRzBWiOzHT0LrU20xmpUxxjlHEPVPNIjrE5qEVoa1PmyiCBKXTYInRikfUzjHoWc4whznKfQiPou0p/zfuzTWqnAd1etWZ7T9kXoZs5Mx1W9KHFHnj72kmOKqmhe/45aAjNBoMWJwVYKPTFoz502Cr0pP6DAxsIWmTG971+p5YaOq9NrDHximvhdzwQtOjjyB9HotSeJnQLc34t7ssjbXRzTRV0g5kH9VGNukBPhjrQbZOEdKJiMaWIWX/oJgS9VkhBkrWO0q0Tm9QlYnGU8zXTep9AdMbuiMb8+U1qFigSa5Bf0+RZxzGplSuxXg5EIPEB1TvE5XedzOxQvu9fV+qQDqyEbp9CXguD4SXfHCuI49HcvxYBY38+ilnEOtKN6/vWoraiK4KcGbvhuiXdlFerSOxv75o/OtzkbjJHtzT2JnXBO1NHXi2/zhOv9sd6vLuVUN8yqx7mW0nzRxX2nc5ilXPtijxD7VRapptTdwer8bQHa3bwtx3N/45Yizmi2h/5N6l5Je11QcsuighBGkP0rbX0RRbOt4rmh1GHOUSDcH90pNUgvZID/O9W8b05WstVdhhv1Y1DNcbvxvtelc74wZcW0EXNHWzUEI3JisLuNq9lRvdC14J12Dm+SKExG1/U5msExZo9cL7VbH7IRK0PwgkMawlqkhgrTZa+lVn1Tn4fPvytdhuL1JHwvoeoVnZ5clNLobmr6gEvlkMzA+Y76lgCjaY+GUOv+EetF+FSaDNm7A91aonSDPPTwtgeTqOglUGzr61h8yMNaMa71MS4I07EmkUGrRs32sNxBzSKlppBxzH2QzW06Enddqhl/BLocNmRnkJH8BBm0SXQvg30WG0PTE+l5QtIg4cnzpS2QtuYo5HQyaABAQyhQUzxZEqP7aB50abyNIaPpaGnVzxOZipoW6Hr43UXdGEIvWxO4bUqbSt0LTWSQeNlAacVOYpAI12SQdsLfXO1HNqTQEdSaKwAvFAR8uxChxhApNBYki/amftA28XoRqzuhJ60M/eCHvWBnltBR72h/T7QYw17TNqZe0GP+0BvQ3PoSA197IbuZ+lL/DDpiJECugx53dCjx0IvkiQwhFYPLn2h593QWNo6LGpBlkOv1NBf/aB9HehWZin0SZkw9Qse5TyVQe6hA61KTfm79IXmR++AxrmiUyuyHDpv3v4jQh/m83m/iMdNPZ8fIjk0nup2ZmnISzvLreh7O0gbyaHxejO0M0uhw4VwjagJfXg4dHErbCNtaJqX+oXQt7El0obmgbpjsubx0Ok14kUG0CBejns2NAaPpYQ56pyALH6dPfACF0iY5Z7Gnjixhx77X1/qoCiHriaYIkNo+jNL6PGI5gjib98SGsvaQMYsh6aBvGZqE+iv6wV3RVYlhUZLFzLmDqUbw4sB9BeLNaml0A5eKLKADgPBH/rQPqvf+NJ5aUMKPeE1CLOAxkmmmj/0oTeNe7ksoKFMpi2UzgV/aEP7ocjcJbUMmu7ZsIIW/aEN/cUaSn+bQ+NzlswKmmZOV8bQo+btiRtjaNh3xY5upTF+LIyhv+9uBDWGxiECLKFDp5Y0PREaxQqYLXRW64pPhC66u6ECGi9xXZ4WfB403dnL7KEx11o/Gxpvm3C6mBXQNamfBk1Cpz2g6RmG9TOhIy60pxBapTTdzgzPVLoSuo89KIB4d7dOPBDaUYUODehwndCNfc+CRj96rC80na78WfbAo+1BwayGDpd7KhafA+1QuOsPjRVusoyfAk0PXKUqZh1oer4Rxk+A3tADV0pmHWh65s6zV1o/Nf1ZTisNAk3VgHisvzqgG0UA61T60IQO1cw60Czc/K85r9E5TdNonS9ufg8azHpK971SYdB0mF8NevwH+g/0H+g/0eOXK11Nzx0myc+fyWQz4DKccejge/7cXB5zHQy6dgM5LVoDGo/+ax09YmmASyD8dxOZNDCRhYV032qSrKSPm5o0XlzRyi/7QvczmkGLj7Al+yDtzYwy04nD6/aRGXRqxIzPOAa0sN+qp9QXmZMjGCJHnwBmzPg0U0ELsE0y1gsbZcbFs1JTZvYBGs9XNx8DCrMjLcDmpPZqp0W5FJyxNQh6Ghsyl2KXh7TFJmQrmRH6B7jmzPRIB63zx7HB3CQXZA+YBXMUzWBmw4xin7wSOzhphr/LtQmnWqPzZIeM0LtuU3csW0fYtLpqkemGbSgWFXKRWjKzD1qM1Yq5wq4QvAJSpno5rUFcrjZrjYyWxvWnbZlL7KDC5vZeZSmTLHuXwsm5LjQ8Odkjozt28PaWWjPTI4Vp4e2vKzZPnOUJ0ttwSRtpnYpyheEjLZBbAOuDHH3+s4OZ3NR6sYC/sHRq4nmXVbITL6C2uP7gSK7wHBS5DzJaeoaLZvdirp7ghGVwWSX7mAjtePlBUNDDNlHPNtu902rfcT/maoUO9O3kukq2sEA5rk+esgGISehyIXiLtWcl4Czl6LgM/GLC2yJwnOIEkJqk2MrY4ZZL7m+GQL5ZvFdZoGD+LJfcJ6mHg75LmodkjqIfuCUDbiOBrmYPYR5Y59LR1w07wt+CmYeO64YdtCkD+w2YqRfWNqFJQ/b6zJ/1TWh2NMKwV/cGH1fq2/2QQV6d+WIOcQsr9trMH80trC7UvwWzsC0bxOx1O+FH27Zs5UaDL6xz6wZ4D6Ee0Btv8k0dB+6Kj9C5uecn5U4vh1xmSZ0blabxq42Ds86NSquddwcSezCZVVvC0ka27iDOHgb5Y6ax+W4ldtobewhk9vlDb5vjy4bS0G9MH0Rljjw7a2/dPaOtuzf2CVRvjaNPNEYjaqg2SadP6E6hfR2zBzLTX3/8QNrzzHBn98t28DMODpvnCf35wYEJ9l2+Hf3/AanL5rEiN/kUAAAAAElFTkSuQmCC">
+    
+    <!-- Google Fonts: Noto Naskh Arabic & Amiri for authentic Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Chart.js for interactive analytics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        naskh: ['"Noto Naskh Arabic"', 'Amiri', 'serif'],
+                        amiri: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: 'rgb(var(--primary-50) / <alpha-value>)',
+                            100: 'rgb(var(--primary-100) / <alpha-value>)',
+                            200: 'rgb(var(--primary-200) / <alpha-value>)',
+                            300: 'rgb(var(--primary-300) / <alpha-value>)',
+                            400: 'rgb(var(--primary-400) / <alpha-value>)',
+                            500: 'rgb(var(--primary-500) / <alpha-value>)',
+                            600: 'rgb(var(--primary-600) / <alpha-value>)',
+                            700: 'rgb(var(--primary-700) / <alpha-value>)',
+                            800: 'rgb(var(--primary-800) / <alpha-value>)',
+                            900: 'rgb(var(--primary-900) / <alpha-value>)',
+                            950: 'rgb(var(--primary-950) / <alpha-value>)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root, [data-theme="emerald"] {
+            --primary-50: 236 253 245;
+            --primary-100: 209 250 229;
+            --primary-200: 167 243 208;
+            --primary-300: 110 231 183;
+            --primary-400: 52 211 153;
+            --primary-500: 16 185 129;
+            --primary-600: 5 150 105;
+            --primary-700: 4 120 87;
+            --primary-800: 6 95 70;
+            --primary-900: 6 78 59;
+            --primary-950: 2 44 34;
+            --theme-hex: #10b981;
+            --theme-hex-dark: #059669;
+        }
+
+        [data-theme="blue"] {
+            --primary-50: 239 246 255;
+            --primary-100: 219 234 254;
+            --primary-200: 191 219 254;
+            --primary-300: 147 197 253;
+            --primary-400: 96 165 250;
+            --primary-500: 59 130 246;
+            --primary-600: 37 99 235;
+            --primary-700: 29 78 216;
+            --primary-800: 30 64 175;
+            --primary-900: 30 58 138;
+            --primary-950: 23 37 84;
+            --theme-hex: #3b82f6;
+            --theme-hex-dark: #2563eb;
+        }
+
+        [data-theme="purple"] {
+            --primary-50: 245 243 255;
+            --primary-100: 237 233 254;
+            --primary-200: 221 214 254;
+            --primary-300: 196 181 253;
+            --primary-400: 167 139 250;
+            --primary-500: 139 92 246;
+            --primary-600: 124 58 237;
+            --primary-700: 109 40 217;
+            --primary-800: 91 33 182;
+            --primary-900: 76 29 149;
+            --primary-950: 46 16 101;
+            --theme-hex: #8b5cf6;
+            --theme-hex-dark: #7c3aed;
+        }
+
+        [data-theme="amber"] {
+            --primary-50: 255 251 235;
+            --primary-100: 254 243 199;
+            --primary-200: 253 230 138;
+            --primary-300: 252 211 77;
+            --primary-400: 251 191 36;
+            --primary-500: 245 158 11;
+            --primary-600: 217 119 6;
+            --primary-700: 180 83 9;
+            --primary-800: 146 64 14;
+            --primary-900: 120 53 15;
+            --primary-950: 69 26 3;
+            --theme-hex: #f59e0b;
+            --theme-hex-dark: #d97706;
+        }
+
+        [data-theme="rose"] {
+            --primary-50: 255 241 242;
+            --primary-100: 255 228 230;
+            --primary-200: 254 205 211;
+            --primary-300: 253 164 175;
+            --primary-400: 251 113 133;
+            --primary-500: 244 63 94;
+            --primary-600: 225 29 72;
+            --primary-700: 190 18 60;
+            --primary-800: 159 18 57;
+            --primary-900: 136 19 55;
+            --primary-950: 76 5 25;
+            --theme-hex: #f43f5e;
+            --theme-hex-dark: #e11d48;
+        }
+
+        [data-theme="cyan"] {
+            --primary-50: 236 254 255;
+            --primary-100: 207 250 254;
+            --primary-200: 165 243 252;
+            --primary-300: 103 232 249;
+            --primary-400: 34 211 238;
+            --primary-500: 6 182 212;
+            --primary-600: 8 145 178;
+            --primary-700: 14 116 144;
+            --primary-800: 21 94 117;
+            --primary-900: 22 78 99;
+            --primary-950: 8 51 68;
+            --theme-hex: #06b6d4;
+            --theme-hex-dark: #0891b2;
+        }
+
+        body {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.04);
+            border-radius: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgb(var(--primary-500) / 0.4);
+            border-radius: 8px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgb(var(--primary-500) / 0.7);
+        }
+
+        /* Micro-animations */
+        @keyframes popIn {
+            0% { transform: scale(0.92); opacity: 0; }
+            70% { transform: scale(1.03); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes pulseFlame {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.15) rotate(-4deg); }
+        }
+
+        .animate-pop {
+            animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .flame-active {
+            display: inline-block;
+            animation: pulseFlame 2s infinite ease-in-out;
+        }
+
+        .day-btn {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .day-btn:active {
+            transform: scale(0.88);
+        }
+
+        /* ===== Mobile-friendly layer ===== */
+        .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { overflow-x: hidden; padding-bottom: env(safe-area-inset-bottom); }
+        header { padding-top: env(safe-area-inset-top); }
+        @media (max-width: 767px) {
+            /* 16px inputs stop iOS from auto-zooming when focused */
+            input, select, textarea { font-size: 16px !important; }
+            .tap-44 { min-width: 44px; min-height: 44px; }
+            .filter-btn { min-height: 40px; }
+        }
+        @media (max-width: 639px) {
+            #habitModal > div, #memberModal > div, #resetModal > div,
+            #bulkNamesModal > div, #cloudSyncModal > div, #installAppModal > div {
+                padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+                width: 100%;
+                max-width: 100%;
+            }
+            #habitModal > div, #memberModal > div, #resetModal > div { max-height: 92dvh; overflow-y: auto; }
+            #toastNotification { left: 1rem !important; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)) !important; }
+        }
+        .m-day-btn { min-height: 44px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-300 selection:bg-primary-500 selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+            <!-- Brand / Title -->
+            <div class="flex items-center gap-2.5 sm:gap-3 cursor-pointer min-w-0" onclick="switchView('admin')">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-2xl bg-primary-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-primary-600/25">
+                    <i class="ph-fill ph-mosque"></i>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-xl font-bold text-slate-900 dark:text-white leading-tight">مُواظِب</h1>
+                        <span class="hidden sm:inline text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary-100 dark:bg-primary-950 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-800">نسخة التطبيق PWA</span>
+                    </div>
+                    <p class="hidden sm:block text-xs text-slate-500 dark:text-slate-400">تطبيق متابعة العادات الجماعية المتزامن</p>
+                </div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex items-center gap-2 sm:gap-3 flex-wrap md:flex-nowrap">
+                <!-- Day Selector (for simulation/testing current day) -->
+                <div class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 px-3 py-2 min-h-[44px] sm:min-h-0 rounded-xl border border-slate-200 dark:border-slate-700 text-sm">
+                    <span class="text-slate-500 dark:text-slate-400 text-xs">اليوم:</span>
+                    <select id="activeDaySelect" onchange="changeActiveDay(this.value)" class="bg-transparent font-bold text-primary-600 dark:text-primary-400 focus:outline-none cursor-pointer">
+                        <option value="0">الأحد</option>
+                        <option value="1">الإثنين</option>
+                        <option value="2">الثلاثاء</option>
+                        <option value="3">الأربعاء</option>
+                        <option value="4">الخميس</option>
+                        <option value="5">الجمعة</option>
+                        <option value="6">السبت</option>
+                    </select>
+                </div>
+
+                <!-- Add Habit Button -->
+                <button onclick="openHabitModal()" class="flex items-center gap-1.5 bg-primary-600 hover:bg-primary-700 text-white px-3.5 py-2 min-h-[44px] rounded-xl font-semibold text-sm shadow-md shadow-primary-600/20 hover:shadow-lg transition-all active:scale-95">
+                    <i class="ph-bold ph-plus-circle text-lg"></i>
+                    <span class="hidden sm:inline">إضافة عادة للجميع</span><span class="sm:hidden text-sm">عادة</span>
+                </button>
+
+                <!-- Dark/Light Mode Button -->
+                <button onclick="toggleTheme()" id="themeToggleBtn" title="تبديل الوضع الليلي/النهاري" class="tap-44 inline-flex items-center justify-center p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-amber-400 border border-slate-200 dark:border-slate-700 transition-colors">
+                    <i id="themeIcon" class="ph-fill ph-moon text-xl"></i>
+                </button>
+                <!-- Mobile menu toggle -->
+                <button type="button" id="headerMenuBtn" onclick="toggleHeaderMenu()" aria-expanded="false" aria-controls="headerMore" aria-label="القائمة" class="md:hidden tap-44 inline-flex items-center justify-center p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">
+                    <i id="headerMenuIcon" class="ph-bold ph-list text-xl"></i>
+                </button>
+                <!-- Secondary controls: collapsed into a menu on phones -->
+                <div id="headerMore" class="hidden md:flex flex-wrap items-center gap-2 sm:gap-3 w-full md:w-auto order-last md:order-none pt-2 md:pt-0 border-t border-slate-100 dark:border-slate-800 md:border-0">
+                <!-- Install App Button (PWA) -->
+                <button onclick="openInstallAppModal()" id="installAppHeaderBtn" class="flex items-center gap-1.5 px-3 py-2 min-h-[44px] sm:min-h-0 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-100 text-white dark:text-slate-900 text-xs font-bold transition shadow-sm" title="تثبيت كتطبيق على الجوال أو الكمبيوتر">
+                    <i class="ph-bold ph-device-mobile-speaker text-base text-primary-400 dark:text-primary-600"></i>
+                    <span>تثبيت التطبيق</span>
+                </button>
+
+                <!-- Cloud Sync Status Button -->
+                <button onclick="openCloudSyncModal()" id="cloudSyncStatusBtn" class="flex items-center gap-2 px-3 py-2 min-h-[44px] sm:min-h-0 rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-xs font-bold transition shadow-sm" title="إعدادات الربط السحابي أونلاين">
+                    <span id="cloudStatusDot" class="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse"></span>
+                    <i class="ph-bold ph-cloud-arrow-up text-base"></i>
+                    <span id="cloudStatusText">وضع محلي (فعّل السحابة)</span>
+                </button>
+
+                <!-- Share Online Link Button -->
+                <button onclick="copyGroupShareLink()" title="نسخ رابط المجموعة للمشاركين" class="flex items-center gap-1.5 px-3 py-2 min-h-[44px] sm:min-h-0 rounded-xl bg-primary-50 hover:bg-primary-100 dark:bg-primary-950/60 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-800 text-xs font-bold transition">
+                    <i class="ph-bold ph-share-network text-base"></i>
+                    <span class="md:inline">مشاركة الرابط</span>
+                </button>
+
+                <!-- Theme Color Palette Selector -->
+                <div class="flex items-center gap-2 sm:gap-1.5 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700" title="تغيير لون الموقع">
+                    <i class="ph-fill ph-palette text-slate-500 dark:text-slate-400 text-lg ml-1"></i>
+                    <button onclick="setColorTheme('emerald')" id="theme-dot-emerald" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-emerald-500 transition-transform hover:scale-125" title="زمردي"></button>
+                    <button onclick="setColorTheme('blue')" id="theme-dot-blue" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-blue-500 transition-transform hover:scale-125" title="أزرق"></button>
+                    <button onclick="setColorTheme('purple')" id="theme-dot-purple" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-purple-500 transition-transform hover:scale-125" title="بنفسجي"></button>
+                    <button onclick="setColorTheme('amber')" id="theme-dot-amber" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-amber-500 transition-transform hover:scale-125" title="ذهبي"></button>
+                    <button onclick="setColorTheme('rose')" id="theme-dot-rose" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-rose-500 transition-transform hover:scale-125" title="وردي"></button>
+                    <button onclick="setColorTheme('cyan')" id="theme-dot-cyan" class="w-9 h-9 sm:w-5 sm:h-5 rounded-full bg-cyan-500 transition-transform hover:scale-125" title="سماوي"></button>
+                </div>
+
+                <!-- Manage Members Button -->
+                <button onclick="openMemberModal()" title="إضافة مشارك جديد" class="tap-44 inline-flex items-center justify-center p-2 rounded-xl bg-slate-100 hover:bg-primary-50 text-slate-700 hover:text-primary-600 dark:bg-slate-800 dark:hover:bg-primary-950/50 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition-colors">
+                    <i class="ph-bold ph-user-plus text-xl"></i>
+                </button>
+
+                <!-- Reset Week Button -->
+                <button onclick="openResetModal()" title="خيارات التصفير وإعادة الضبط" class="tap-44 inline-flex items-center justify-center p-2 rounded-xl bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:text-slate-300 dark:hover:text-rose-400 border border-slate-200 dark:border-slate-700 transition-colors">
+                    <i class="ph ph-arrow-counter-clockwise text-xl"></i>
+                </button>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs Bar: Main Dashboard vs Individual Pages -->
+        <div class="bg-slate-100/70 dark:bg-slate-900/60 border-t border-slate-200/70 dark:border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar" id="navigationTabsContainer">
+                <!-- Dynamically populated with "لوحة التحكم الرئيسية" + 10 Member Tabs -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-6 sm:space-y-8">
+
+        <!-- ========================================================= -->
+        <!-- VIEW 1: MAIN GROUP CONTROL DASHBOARD (لوحة التحكم الرئيسية) -->
+        <!-- ========================================================= -->
+        <div id="adminDashboardView" class="space-y-8">
+
+            <!-- Group Banner & Quick Instructions -->
+            <div class="bg-gradient-to-l from-primary-700 via-primary-600 to-primary-800 rounded-3xl p-5 sm:p-8 text-white shadow-xl shadow-primary-900/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold">
+                        <i class="ph-fill ph-crown text-amber-300 text-sm"></i>
+                        <span>لوحة التحكم والمتابعة الجماعية</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold">مرحباً بك في لوحة متابعة الفريق</h2>
+                    <p class="text-white/85 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        من هنا يمكنك رؤية ملخص إنجاز جميع الأشخاص (من أنجز أهداف اليوم ومن لم ينجز بعد)، كما يمكن لكل شخص الدخول إلى صفحته الخاصة من الشريط العلوي لتسجيل عاداته اليومية أو تعديل اسمه.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3 shrink-0">
+                    <button onclick="openInstallAppModal()" class="flex items-center justify-center gap-2 min-h-[44px] bg-slate-950/90 hover:bg-slate-950 text-white border border-white/20 px-4 py-2.5 rounded-2xl font-bold text-sm shadow-md transition">
+                        <i class="ph-bold ph-download-simple text-lg text-amber-300"></i>
+                        <span>تحميل وتثبيت التطبيق للجوال</span>
+                    </button>
+                    <button onclick="openCloudSyncModal()" class="flex items-center justify-center gap-2 min-h-[44px] bg-amber-400 hover:bg-amber-300 text-slate-950 px-4 py-2.5 rounded-2xl font-bold text-sm shadow-md transition">
+                        <i class="ph-bold ph-cloud-check text-lg"></i>
+                        <span>تحويل لداشبورد سحابي أونلاين</span>
+                    </button>
+                    <button onclick="openMemberModal()" class="flex items-center justify-center gap-2 min-h-[44px] bg-white text-primary-700 hover:bg-primary-50 px-4 py-2.5 rounded-2xl font-bold text-sm shadow-md transition">
+                        <i class="ph-bold ph-user-plus text-lg"></i>
+                        <span>إضافة شخص جديد</span>
+                    </button>
+                    <button onclick="openBulkNamesModal()" class="flex items-center justify-center gap-2 min-h-[44px] bg-black/20 hover:bg-black/30 text-white border border-white/25 px-4 py-2.5 rounded-2xl font-semibold text-sm transition">
+                        <i class="ph-bold ph-pencil-line text-lg"></i>
+                        <span>تعديل أسماء الـ 10 أشخاص</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Group KPI Cards (4 Cards) -->
+            <section aria-label="ملخص المجموعة" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Group KPI 1 -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">أشخاص أنجزوا كامل اليوم</p>
+                        <div class="flex items-baseline gap-2">
+                            <h3 id="groupKpiDoneToday" class="text-3xl font-bold text-primary-600 dark:text-primary-400">0/10</h3>
+                            <span id="groupKpiDayName" class="text-xs px-2 py-0.5 rounded-md bg-primary-50 dark:bg-primary-950 text-primary-700 dark:text-primary-300 font-bold">الخميس</span>
+                        </div>
+                        <p id="groupKpiRemainingText" class="text-xs text-slate-500 dark:text-slate-400 pt-1">بانتظار البقية لإكمال مهامهم</p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-primary-50 dark:bg-primary-950/60 text-primary-600 dark:text-primary-400 flex items-center justify-center text-3xl border border-primary-100 dark:border-primary-900">
+                        <i class="ph-duotone ph-check-fat"></i>
+                    </div>
+                </div>
+
+                <!-- Group KPI 2 -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">متصدر الأسبوع حالياً</p>
+                        <div class="flex items-baseline gap-2">
+                            <h3 id="groupKpiTopMember" class="text-2xl font-bold text-amber-600 dark:text-amber-400 truncate max-w-[160px]">أحمد</h3>
+                        </div>
+                        <p id="groupKpiTopScore" class="text-xs text-amber-700 dark:text-amber-300 pt-1 font-semibold">بنسبة إنجاز 100% 🔥</p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 dark:bg-amber-950/60 text-amber-500 flex items-center justify-center text-3xl border border-amber-100 dark:border-amber-900">
+                        <i class="ph-duotone ph-trophy"></i>
+                    </div>
+                </div>
+
+                <!-- Group KPI 3 -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">متوسط إنجاز المجموعة</p>
+                        <div class="flex items-baseline gap-2">
+                            <h3 id="groupKpiAvgRate" class="text-3xl font-bold text-slate-900 dark:text-white">78%</h3>
+                            <span class="text-xs text-slate-400">هذا الأسبوع</span>
+                        </div>
+                        <div class="w-36 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-2">
+                            <div id="groupKpiAvgBar" class="h-full bg-primary-500 rounded-full transition-all duration-500" style="width: 78%"></div>
+                        </div>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center text-3xl border border-blue-100 dark:border-blue-900">
+                        <i class="ph-duotone ph-chart-polar"></i>
+                    </div>
+                </div>
+
+                <!-- Group KPI 4 -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">لم يسجلوا أي عادة اليوم</p>
+                        <div class="flex items-baseline gap-2">
+                            <h3 id="groupKpiInactiveCount" class="text-3xl font-bold text-rose-600 dark:text-rose-400">2</h3>
+                            <span class="text-xs text-slate-400">أشخاص</span>
+                        </div>
+                        <p id="groupKpiInactiveNames" class="text-xs text-rose-600 dark:text-rose-400 truncate max-w-[170px] pt-1">يحتاجون إلى تذكير وتشجيع</p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-3xl border border-rose-100 dark:border-rose-900">
+                        <i class="ph-duotone ph-bell-ringing"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Who Completed Today vs Who Didn't Section -->
+            <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Column 1: Completed All Habits Today -->
+                <div class="bg-white dark:bg-slate-900 rounded-3xl border border-emerald-200/80 dark:border-emerald-900/50 p-5 shadow-sm">
+                    <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 dark:border-slate-800">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-base">أتمّوا جميع عادات اليوم 🌟</h3>
+                        </div>
+                        <span id="badgeCountFull" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">0</span>
+                    </div>
+                    <div id="listDoneFull" class="space-y-2 max-h-60 overflow-y-auto pe-1">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Column 2: Partially Completed Today -->
+                <div class="bg-white dark:bg-slate-900 rounded-3xl border border-amber-200/80 dark:border-amber-900/50 p-5 shadow-sm">
+                    <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 dark:border-slate-800">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-base">أنجزوا جزءاً من العادات ⏳</h3>
+                        </div>
+                        <span id="badgeCountPartial" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300">0</span>
+                    </div>
+                    <div id="listDonePartial" class="space-y-2 max-h-60 overflow-y-auto pe-1">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Column 3: Did Not Record Anything Today -->
+                <div class="bg-white dark:bg-slate-900 rounded-3xl border border-rose-200/80 dark:border-rose-900/50 p-5 shadow-sm">
+                    <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 dark:border-slate-800">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-base">لم يسجلوا اليوم بعد ⚠️</h3>
+                        </div>
+                        <span id="badgeCountNone" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300">0</span>
+                    </div>
+                    <div id="listDoneNone" class="space-y-2 max-h-60 overflow-y-auto pe-1">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Control Table: All Members Progress & Today's Habits Matrix -->
+            <section class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm overflow-hidden">
+                <div class="p-4 sm:p-6 border-b border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="ph-fill ph-table text-primary-600 dark:text-primary-400 text-2xl"></i>
+                            <span>جدول المتابعة الشامل للمشاركين (<span id="adminTableDayTitle">الخميس</span>)</span>
+                        </h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                            شاهد تفاصيل كل شخص: ماذا أنجز اليوم، سلسلة أيامه، ونسبته الأسبوعية — أو اضغط على اسمه لفتح صفحته الخاصة
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-2 w-full sm:w-auto">
+                        <div class="relative w-full sm:w-auto">
+                            <i class="ph ph-magnifying-glass absolute right-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                            <input type="text" id="memberSearchInput" oninput="renderAdminDashboard()" placeholder="ابحث باسم الشخص..."
+                                class="w-full sm:w-auto pr-9 pl-4 py-2.5 sm:py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="adminMobileList" class="md:hidden p-3 space-y-3"></div>
+                <div class="hidden md:block overflow-x-auto">
+                    <table class="w-full text-right border-collapse min-w-[900px]">
+                        <thead>
+                            <tr id="adminTableHeaderRow" class="bg-slate-50/80 dark:bg-slate-800/50 border-b border-slate-200/70 dark:border-slate-800 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
+                                <!-- Populated dynamically -->
+                            </tr>
+                        </thead>
+                        <tbody id="adminMembersTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/70">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Group Comparison Bar Chart -->
+            <section class="bg-white dark:bg-slate-900 p-4 sm:p-6 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="ph-fill ph-chart-bar-horizontal text-primary-600 dark:text-primary-400 text-xl"></i>
+                            <span>مقارنة إنجاز الأشخاص خلال الأسبوع</span>
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">ترتيب المشاركين حسب إجمالي العادات المكتملة على مدار أيام الأسبوع</p>
+                    </div>
+                </div>
+                <div class="relative h-60 sm:h-72 w-full">
+                    <canvas id="groupComparisonChart"></canvas>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 2: INDIVIDUAL MEMBER PAGE (الصفحة الخاصة بكل شخص)      -->
+        <!-- ========================================================= -->
+        <div id="memberPersonalView" class="hidden space-y-8">
+
+            <!-- Personal Profile Header Card -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <div id="personalMemberAvatar" class="w-16 h-16 rounded-2xl bg-primary-100 dark:bg-primary-950 text-primary-600 dark:text-primary-400 flex items-center justify-center text-3xl font-bold border border-primary-200 dark:border-primary-800 shadow-sm">
+                        👤
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <h2 id="personalMemberNameTitle" class="text-2xl font-bold text-slate-900 dark:text-white">صفحة المتابعة</h2>
+                            <button onclick="openEditCurrentMemberName()" class="inline-flex items-center gap-1 text-xs px-3 py-2 sm:px-2.5 sm:py-1 rounded-lg bg-slate-100 hover:bg-primary-50 dark:bg-slate-800 dark:hover:bg-primary-950/60 text-slate-600 hover:text-primary-600 dark:text-slate-300 font-semibold transition" title="تغيير الاسم">
+                                <i class="ph-bold ph-pencil-simple"></i>
+                                <span>تعديل الاسم</span>
+                            </button>
+                        </div>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">سجّل عاداتك اليومية هنا، وسيتم تحديث تقدمك تلقائياً في لوحة التحكم الرئيسية للمجموعة</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2.5 self-stretch sm:self-center">
+                    <button onclick="markAllTodayForCurrentMember()" class="flex items-center justify-center gap-1.5 px-4 py-2.5 min-h-[44px] flex-1 sm:flex-none rounded-xl bg-primary-50 hover:bg-primary-100 dark:bg-primary-950/60 dark:hover:bg-primary-900/60 text-primary-700 dark:text-primary-300 font-bold text-xs sm:text-sm border border-primary-200 dark:border-primary-800 transition">
+                        <i class="ph-bold ph-checks text-lg"></i>
+                        <span>إتمام جميع عادات اليوم</span>
+                    </button>
+                    <button type="button" id="pinManageBtn" onclick="openPinManage()" class="flex items-center justify-center gap-1.5 px-4 py-2.5 min-h-[44px] w-full sm:w-auto rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-xs sm:text-sm transition">
+                        <i class="ph-bold ph-lock-key text-lg"></i>
+                        <span>قفل صفحتي بـ PIN</span>
+                    </button>
+                    <button onclick="switchView('admin')" class="flex items-center justify-center gap-1.5 px-4 py-2.5 min-h-[44px] flex-1 sm:flex-none rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs sm:text-sm transition">
+                        <i class="ph-bold ph-squares-four text-lg"></i>
+                        <span>العودة للوحة الرئيسية</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Summary KPI Cards for Selected Member -->
+            <section aria-label="ملخص الإحصائيات الشخصية" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- KPI 1: Total Habits -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">إجمالي العادات</p>
+                        <div class="flex items-baseline gap-2">
+                            <h2 id="kpiTotalHabits" class="text-3xl font-bold text-slate-900 dark:text-white">7</h2>
+                            <span class="text-xs text-slate-400">عادات يومية</span>
+                        </div>
+                        <p id="kpiMemberRankText" class="text-xs text-primary-600 dark:text-primary-400 flex items-center gap-1 pt-1 font-semibold">
+                            <i class="ph-fill ph-medal"></i>
+                            <span>المركز الأول في المجموعة</span>
+                        </p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center text-3xl border border-blue-100 dark:border-blue-900">
+                        <i class="ph-duotone ph-list-checks"></i>
+                    </div>
+                </div>
+
+                <!-- KPI 2: Longest Streak -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">أطول سلسلة أيام</p>
+                        <div class="flex items-baseline gap-2">
+                            <h2 id="kpiLongestStreak" class="text-3xl font-bold text-amber-600 dark:text-amber-400">5</h2>
+                            <span class="text-xs text-slate-400">أيام متتالية</span>
+                        </div>
+                        <p id="kpiBestHabitName" class="text-xs text-amber-700 dark:text-amber-300 truncate max-w-[160px] pt-1">
+                            المحافظة على الصلوات الخمس
+                        </p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 dark:bg-amber-950/60 text-amber-500 flex items-center justify-center text-3xl border border-amber-100 dark:border-amber-900">
+                        <span class="flame-active">🔥</span>
+                    </div>
+                </div>
+
+                <!-- KPI 3: Weekly Completion Rate -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">نسبة إنجاز الأسبوع</p>
+                        <div class="flex items-baseline gap-2">
+                            <h2 id="kpiWeeklyRate" class="text-3xl font-bold text-primary-600 dark:text-primary-400">75%</h2>
+                            <span id="kpiWeeklyCount" class="text-xs text-slate-400">(21/28)</span>
+                        </div>
+                        <div class="w-36 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-2">
+                            <div id="kpiWeeklyBar" class="h-full bg-primary-500 rounded-full transition-all duration-500" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-primary-50 dark:bg-primary-950/60 text-primary-600 dark:text-primary-400 flex items-center justify-center text-3xl border border-primary-100 dark:border-primary-900">
+                        <i class="ph-duotone ph-chart-line-up"></i>
+                    </div>
+                </div>
+
+                <!-- KPI 4: Today's Completed Goals -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center justify-between">
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-1.5">
+                            <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">أهداف اليوم المكتملة</p>
+                            <span id="kpiTodayBadge" class="text-[11px] px-2 py-0.5 rounded-md bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-300 font-semibold">الخميس</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <h2 id="kpiTodayCompleted" class="text-3xl font-bold text-purple-600 dark:text-purple-400">3/7</h2>
+                            <span id="kpiTodayPercent" class="text-xs text-slate-400">75% مكتمل</span>
+                        </div>
+                        <p id="kpiTodayStatusText" class="text-xs text-purple-600 dark:text-purple-400 pt-1">
+                            أداء رائع، اقتربت من الهدف!
+                        </p>
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-purple-50 dark:bg-purple-950/60 text-purple-600 dark:text-purple-400 flex items-center justify-center text-3xl border border-purple-100 dark:border-purple-900">
+                        <i class="ph-duotone ph-target"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Weekly Habit Grid Card -->
+            <section class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm overflow-hidden">
+                <!-- Section Header -->
+                <div class="p-4 sm:p-6 border-b border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="ph-fill ph-check-square-offset text-primary-600 dark:text-primary-400 text-2xl"></i>
+                            <span>جدول المتابعة الأسبوعي الخاص بـ <span id="tableMemberSubName" class="text-primary-600 dark:text-primary-400"></span></span>
+                        </h2>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">انقر على مربعات الأيام لتسجيل إنجازك اليومي وتحديث سلسلة الأيام المتتالية تلقائياً</p>
+                    </div>
+
+                    <!-- Category Filter Pills -->
+                    <div class="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0">
+                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-primary-600 text-white transition-all">
+                            الكل
+                        </button>
+                        <button onclick="setFilter('عبادات')" id="filter-عبادات" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">
+                            عبادات
+                        </button>
+                        <button onclick="setFilter('صحة')" id="filter-صحة" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">
+                            صحة ولياقة
+                        </button>
+                        <button onclick="setFilter('ثقافة')" id="filter-ثقافة" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">
+                            ثقافة وتطوير
+                        </button>
+                        <button onclick="setFilter('أسلوب حياة')" id="filter-أسلوب حياة" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">
+                            أسلوب حياة
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Responsive Table Wrapper -->
+                <div id="habitsMobileList" class="md:hidden p-3 space-y-3"></div>
+                <div class="hidden md:block overflow-x-auto">
+                    <table class="w-full text-right border-collapse min-w-[760px]">
+                        <thead>
+                            <tr class="bg-slate-50/80 dark:bg-slate-800/50 border-b border-slate-200/70 dark:border-slate-800 text-slate-600 dark:text-slate-300 text-sm">
+                                <th class="py-4 px-6 font-bold w-72">العادة اليومية</th>
+                                <th id="th-day-0" class="py-4 px-2 text-center font-bold w-16">الأحد</th>
+                                <th id="th-day-1" class="py-4 px-2 text-center font-bold w-16">الإثنين</th>
+                                <th id="th-day-2" class="py-4 px-2 text-center font-bold w-16">الثلاثاء</th>
+                                <th id="th-day-3" class="py-4 px-2 text-center font-bold w-16">الأربعاء</th>
+                                <th id="th-day-4" class="py-4 px-2 text-center font-bold w-16">الخميس</th>
+                                <th id="th-day-5" class="py-4 px-2 text-center font-bold w-16">الجمعة</th>
+                                <th id="th-day-6" class="py-4 px-2 text-center font-bold w-16">السبت</th>
+                                <th class="py-4 px-4 text-center font-bold w-28">سلسلة الأيام</th>
+                                <th class="py-4 px-4 text-center font-bold w-32">الإنجاز</th>
+                                <th class="py-4 px-4 text-center font-bold w-24">إجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="habitsTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/70">
+                            <!-- Dynamically rendered by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty State (hidden by default) -->
+                <div id="emptyHabitsState" class="hidden py-14 px-4 text-center space-y-3">
+                    <div class="w-16 h-16 rounded-full bg-slate-100 dark:bg-slate-800 mx-auto flex items-center justify-center text-3xl text-slate-400">
+                        <i class="ph ph-notebook"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-700 dark:text-slate-200">لا توجد عادات في هذا التصنيف</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto">ابدأ بإضافة عاداتك اليومية لتتبع تقدمك وبناء سلسلة إنجازاتك الأسبوعية.</p>
+                </div>
+            </section>
+
+            <!-- Charts & Visual Analytics Section for Personal View -->
+            <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Chart 1: Daily Progress & Streak Momentum (Bar + Line Combo) -->
+                <div class="lg:col-span-2 bg-white dark:bg-slate-900 p-4 sm:p-6 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                                <i class="ph-fill ph-chart-bar text-primary-600 dark:text-primary-400 text-xl"></i>
+                                <span>مؤشر الإنجاز الأسبوعي وسلسلة الأيام</span>
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">مقارنة بين عدد العادات المنجزة يومياً وزخم الاستمرارية على مدار أيام الأسبوع</p>
+                        </div>
+                        <div class="flex items-center gap-4 text-xs font-medium">
+                            <span class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                                <span class="w-3 h-3 rounded-sm bg-primary-500 inline-block"></span>
+                                العادات المكتملة
+                            </span>
+                            <span class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                                <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+                                زخم السلسلة التراكمي
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="relative h-60 sm:h-72 w-full">
+                        <canvas id="weeklyMomentumChart"></canvas>
+                    </div>
+
+                    <div id="dailyMomentumBar" class="grid grid-cols-7 gap-2 mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- Chart 2: Overall Weekly Goal Completion Doughnut + Insights -->
+                <div class="bg-white dark:bg-slate-900 p-4 sm:p-6 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="ph-fill ph-chart-pie-slice text-primary-600 dark:text-primary-400 text-xl"></i>
+                            <span>حصيلة الأسبوع الإجمالية</span>
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">نسبة تحقيق الأهداف الكلية خلال أيام الأسبوع السبعة</p>
+                    </div>
+
+                    <div class="relative h-56 w-full my-4 flex items-center justify-center">
+                        <canvas id="overallDonutChart"></canvas>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                            <span id="donutCenterPercentage" class="text-3xl font-bold text-slate-900 dark:text-white">75%</span>
+                            <span class="text-xs text-slate-500 dark:text-slate-400">مكتمل</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-primary-50 to-primary-100/50 dark:from-primary-950/40 dark:to-primary-900/20 border border-primary-200/70 dark:border-primary-800/60 rounded-2xl p-4 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-primary-800 dark:text-primary-300 flex items-center gap-1.5">
+                                <i class="ph-fill ph-sparkle text-amber-500"></i>
+                                <span>تحليل الأداء الأسبوعي</span>
+                            </span>
+                            <span id="perfectDaysBadge" class="text-xs font-bold px-2 py-0.5 rounded-lg bg-white dark:bg-slate-800 text-primary-700 dark:text-primary-300 shadow-sm">
+                                3 أيام مثالية 🌟
+                            </span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                            «أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ» — استمرارك اليومي مع مجموعتك يعينك على الثبات والالتزام.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Add / Edit Shared Habit Modal -->
+    <div id="habitModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-md w-full p-6 shadow-2xl animate-pop">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+                <h3 id="modalTitle" class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                    <i class="ph-fill ph-plus-circle text-primary-600"></i>
+                    <span>إضافة عادة يومية للجميع</span>
+                </h3>
+                <button onclick="closeHabitModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <form id="habitForm" onsubmit="saveHabitForm(event)" class="space-y-5 mt-5">
+                <input type="hidden" id="editHabitId" value="">
+
+                <div>
+                    <label for="habitNameInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">عنوان العادة أو الهدف اليومي</label>
+                    <input type="text" id="habitNameInput" required placeholder="مثال: صلاة الضحى، قراءة 20 دقيقة..."
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label for="habitCategoryInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">التصنيف</label>
+                        <select id="habitCategoryInput" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="عبادات">عبادات</option>
+                            <option value="صحة">صحة ولياقة</option>
+                            <option value="ثقافة">ثقافة وتطوير</option>
+                            <option value="أسلوب حياة">أسلوب حياة</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="habitTargetInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">الهدف الأسبوعي</label>
+                        <select id="habitTargetInput" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="7">7 أيام (يومياً)</option>
+                            <option value="6">6 أيام في الأسبوع</option>
+                            <option value="5">5 أيام في الأسبوع</option>
+                            <option value="4">4 أيام في الأسبوع</option>
+                            <option value="3">3 أيام في الأسبوع</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">اختر أيقونة معبرة</label>
+                    <div id="iconPickerContainer" class="grid grid-cols-6 gap-2"></div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">اللون المميز للعادة</label>
+                    <div id="colorPickerContainer" class="flex items-center gap-3"></div>
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                    <button type="button" onclick="closeHabitModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        إلغاء
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-primary-600 hover:bg-primary-700 text-white shadow-md shadow-primary-600/20 transition">
+                        حفظ العادة
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add / Edit Single Member Modal -->
+    <div id="memberModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-md w-full p-6 shadow-2xl animate-pop">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+                <h3 id="memberModalTitle" class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                    <i class="ph-fill ph-user-circle-plus text-primary-600"></i>
+                    <span>إضافة / تعديل اسم المشارك</span>
+                </h3>
+                <button onclick="closeMemberModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <form onsubmit="saveMemberForm(event)" class="space-y-5 mt-5">
+                <input type="hidden" id="editMemberId" value="">
+                <div>
+                    <label for="memberNameInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">اسم الشخص</label>
+                    <input type="text" id="memberNameInput" required placeholder="أدخل الاسم الثلاثي أو الثنائي..."
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">الرمز التعبيري (الأفاتار)</label>
+                    <div id="avatarPickerContainer" class="grid grid-cols-6 gap-2"></div>
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                    <button type="button" onclick="closeMemberModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        إلغاء
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-primary-600 hover:bg-primary-700 text-white shadow-md transition">
+                        حفظ البيانات
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bulk Edit All 10 Names Modal -->
+    <div id="bulkNamesModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-lg w-full p-6 shadow-2xl animate-pop max-h-[92dvh] sm:max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                    <i class="ph-fill ph-users-four text-primary-600"></i>
+                    <span>تعديل أسماء المشاركين سريعاً</span>
+                </h3>
+                <button onclick="closeBulkNamesModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <form onsubmit="saveBulkNamesForm(event)" class="flex-1 overflow-y-auto space-y-3 my-4 pe-1" id="bulkNamesInputsContainer">
+                <!-- Populated dynamically -->
+            </form>
+
+            <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <button type="button" onclick="closeBulkNamesModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    إلغاء
+                </button>
+                <button type="button" onclick="saveBulkNamesForm(event)" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-primary-600 hover:bg-primary-700 text-white shadow-md transition">
+                    حفظ جميع الأسماء
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reset Confirmation Modal -->
+    <div id="resetModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-sm w-full p-6 shadow-2xl animate-pop text-center space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-rose-100 dark:bg-rose-950/70 text-rose-600 dark:text-rose-400 mx-auto flex items-center justify-center text-3xl">
+                <i class="ph-duotone ph-warning-circle"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">إعادة ضبط بيانات الأسبوع</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                يمكنك تصفير علامات الإنجاز لجميع الـ 10 أشخاص للبدء بأسبوع جديد، أو استعادة البيانات الافتراضية للتجربة.
+            </p>
+            <div class="flex flex-col gap-2 pt-2">
+                <button onclick="clearCurrentWeekChecks()" class="w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm transition">
+                    تصفير إنجازات الجميع لهذا الأسبوع
+                </button>
+                <button onclick="restoreDefaultState()" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition">
+                    استعادة الـ 10 أشخاص والبيانات الافتراضية
+                </button>
+                <button onclick="closeResetModal()" class="w-full py-2 px-4 rounded-xl text-slate-500 hover:text-slate-700 dark:text-slate-400 text-sm">
+                    إلغاء الأمر
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cloud Sync & Online Deployment Modal -->
+    <div id="cloudSyncModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-2xl w-full p-6 shadow-2xl animate-pop max-h-[92dvh] sm:max-h-[92vh] flex flex-col">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-primary-100 dark:bg-primary-950 text-primary-600 dark:text-primary-400 flex items-center justify-center text-2xl">
+                        <i class="ph-fill ph-cloud-arrow-up"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">تحويل اللوحة إلى داشبورد سحابي أونلاين معتمد</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">مزامنة فورية (Real-Time) بين جوالات جميع المشاركين الـ 10</p>
+                    </div>
+                </div>
+                <button onclick="closeCloudSyncModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <div class="flex-1 overflow-y-auto space-y-5 my-4 pe-1 text-sm">
+                <!-- Explanation Box -->
+                <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2">
+                    <h4 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <i class="ph-fill ph-info text-primary-600 text-lg"></i>
+                        <span>كيف يعمل النظام الأونلاين المعتمد؟</span>
+                    </h4>
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        في الوضع العادي تُحفظ البيانات داخل متصفح جهازك فقط. ولجعل الـ 10 أشخاص يدخلون من جوالاتهم المختلفة ويظهر إنجازهم عندك في نفس اللحظة، تم برمجة هذه اللوحة لترتبط مباشرة بقاعدة بيانات <strong>Google Firebase Realtime Database</strong> المجانية والمعتمدة عالمياً.
+                    </p>
+                </div>
+
+                <!-- Step by Step Guide -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                    <div class="p-3.5 rounded-2xl bg-primary-50/60 dark:bg-primary-950/30 border border-primary-200/60 dark:border-primary-800/60 space-y-1">
+                        <span class="inline-block px-2 py-0.5 rounded-md bg-primary-600 text-white font-bold">الخطوة 1</span>
+                        <p class="font-bold text-slate-900 dark:text-white pt-1">إنشاء قاعدة بيانات مجانية</p>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            ادخل لموقع <code class="font-mono bg-white dark:bg-slate-800 px-1 rounded">console.firebase.google.com</code> وأنشئ مشروعاً ثم اختر <strong>Realtime Database</strong> واضبط القواعد (Rules) على <code class="font-mono">true</code>.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-primary-50/60 dark:bg-primary-950/30 border border-primary-200/60 dark:border-primary-800/60 space-y-1">
+                        <span class="inline-block px-2 py-0.5 rounded-md bg-primary-600 text-white font-bold">الخطوة 2</span>
+                        <p class="font-bold text-slate-900 dark:text-white pt-1">الصق رابط القاعدة بالأسفل</p>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            انسخ رابط قاعدة البيانات الذي ينتهي بـ <code class="font-mono">firebaseio.com</code> وضعه في الحقل أدناه لتفعيل التزامن الحي.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-primary-50/60 dark:bg-primary-950/30 border border-primary-200/60 dark:border-primary-800/60 space-y-1">
+                        <span class="inline-block px-2 py-0.5 rounded-md bg-primary-600 text-white font-bold">الخطوة 3</span>
+                        <p class="font-bold text-slate-900 dark:text-white pt-1">ارفع الملف على رابط رسمي</p>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            احفظ هذا الملف باسم <code class="font-mono">index.html</code> وارفعه مجاناً على <strong>Netlify Drop</strong> أو <strong>Vercel</strong> أو <strong>GitHub Pages</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Configuration Form -->
+                <form onsubmit="saveCloudConfig(event)" class="space-y-4 pt-2">
+                    <div>
+                        <label for="firebaseDbUrlInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">
+                            رابط قاعدة البيانات السحابية (Firebase Realtime Database URL)
+                        </label>
+                        <input type="url" id="firebaseDbUrlInput" dir="ltr" placeholder="https://your-project-id-default-rtdb.firebaseio.com"
+                            class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white font-mono text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary-500">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="cloudRoomIdInput" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1.5">
+                                كود المجموعة (Group Room ID)
+                            </label>
+                            <input type="text" id="cloudRoomIdInput" dir="ltr" placeholder="group-10-friends" value="muwazib-group-1"
+                                class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white font-mono text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        <div class="flex flex-col justify-end">
+                            <button type="button" onclick="syncNowFromCloud()" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs flex items-center justify-center gap-2 border border-slate-200 dark:border-slate-700 transition">
+                                <i class="ph-bold ph-arrows-clockwise text-base"></i>
+                                <span>تحديث ومزامنة البيانات الآن</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                        <button type="button" onclick="disconnectCloudSync()" class="px-4 py-2 rounded-xl text-xs font-bold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition">
+                            إيقاف الربط السحابي (العودة للوضع المحلي)
+                        </button>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="closeCloudSyncModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                                إغلاق
+                            </button>
+                            <button type="submit" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-primary-600 hover:bg-primary-700 text-white shadow-md shadow-primary-600/20 transition">
+                                حفظ وتفعيل المزامنة السحابية
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Install Mobile App (PWA & APK) Modal -->
+    <div id="installAppModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-2xl w-full p-6 shadow-2xl animate-pop max-h-[92dvh] sm:max-h-[92vh] flex flex-col">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-11 h-11 rounded-2xl bg-primary-600 text-white flex items-center justify-center text-2xl shadow-md">
+                        <i class="ph-fill ph-device-mobile-camera"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">تثبيت «مُواظِب» كتطبيق جوال متزامن</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">يعمل بملء الشاشة على الآيفون والأندرويد مع مزامنة فورية بين الـ 10 أشخاص</p>
+                    </div>
+                </div>
+                <button onclick="closeInstallAppModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <div class="flex-1 overflow-y-auto space-y-5 my-4 pe-1 text-sm">
+                <!-- Direct Install Prompt Box (Appears automatically if browser supports one-click install) -->
+                <div id="directPwaInstallBox" class="hidden p-4 rounded-2xl bg-gradient-to-l from-primary-600 to-primary-700 text-white flex items-center justify-between gap-4 shadow-lg">
+                    <div class="space-y-1">
+                        <h4 class="font-bold text-base flex items-center gap-2">
+                            <i class="ph-fill ph-sparkle text-amber-300"></i>
+                            <span>جهازك يدعم التثبيت المباشر بضغطة واحدة!</span>
+                        </h4>
+                        <p class="text-xs text-white/85">اضغط على الزر لتثبيت تطبيق مُواظِب مباشرة على شاشتك الرئيسية.</p>
+                    </div>
+                    <button onclick="triggerDirectPwaInstall()" class="shrink-0 bg-white text-primary-700 hover:bg-primary-50 px-4 py-2.5 rounded-xl font-bold text-xs shadow-md transition">
+                        تثبيت الآن 📲
+                    </button>
+                </div>
+
+                <!-- 1. How Sync + App works together -->
+                <div class="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/60 space-y-1.5">
+                    <h4 class="font-bold text-emerald-900 dark:text-emerald-300 flex items-center gap-2">
+                        <i class="ph-fill ph-cloud-check text-emerald-600 text-lg"></i>
+                        <span>كيف يكون تطبيقاً ومتزامناً في نفس الوقت؟</span>
+                    </h4>
+                    <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                        تم تجهيز هذا الكود بتقنية <strong>PWA (تطبيقات الويب التقدمية)</strong> المعتمدة من Apple و Google. بمجرد رفعه على رابط (مثل Netlify) وتفعيل قاعدة بيانات <strong>Firebase</strong>، يفتحه كل شخص من الـ 10 على جواله ويضغط <strong>«إضافة إلى الشاشة الرئيسية»</strong>، فينزل عنده كتطبيق مستقل بأيقونة خاصة، وأي صح يضعه في تطبيقه يظهر في تطبيقات البقية فوراً!
+                    </p>
+                </div>
+
+                <!-- 2. iOS & Android Instructions Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- iPhone / iOS Guide -->
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                        <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-base">
+                            <i class="ph-fill ph-apple-logo text-xl"></i>
+                            <span>طريقة التثبيت على الآيفون (iPhone)</span>
+                        </div>
+                        <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <li>افتح رابط اللوحة في متصفح <strong>Safari (سفاري)</strong>.</li>
+                            <li>اضغط على زر <strong>المشاركة (Share)</strong> <i class="ph-bold ph-export inline text-primary-600"></i> في أسفل الشاشة.</li>
+                            <li>مرّر للأسفل واختر <strong>«إضافة إلى الشاشة الرئيسية» (Add to Home Screen)</strong>.</li>
+                            <li>اضغط <strong>إضافة (Add)</strong>، وستظهر أيقونة تطبيق «مُواظِب» بين تطبيقاتك وتفتح بملء الشاشة!</li>
+                        </ol>
+                    </div>
+
+                    <!-- Android Guide -->
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                        <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-base">
+                            <i class="ph-fill ph-android-logo text-emerald-500 text-xl"></i>
+                            <span>طريقة التثبيت على الأندرويد (Android)</span>
+                        </div>
+                        <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <li>افتح رابط اللوحة في متصفح <strong>Google Chrome</strong>.</li>
+                            <li>اضغط على <strong>النقاط الثلاث (⋮)</strong> في أعلى المتصفح.</li>
+                            <li>اختر <strong>«تثبيت التطبيق» (Install App)</strong> أو <strong>«الإضافة إلى الشاشة الرئيسية»</strong>.</li>
+                            <li>سيتم تثبيته فوراً كتطبيق رسمي في درج التطبيقات لديك.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- 3. Converting to APK / App Store Package -->
+                <div class="p-4 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/60 space-y-1.5">
+                    <h4 class="font-bold text-amber-900 dark:text-amber-300 flex items-center gap-2">
+                        <i class="ph-fill ph-package text-amber-600 text-lg"></i>
+                        <span>هل تريد ملف تطبيق أندرويد (APK) مباشر لإرساله بالواتساب؟</span>
+                    </h4>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                        بعد رفع ملفك على Netlify أو Vercel والحصول على الرابط، يمكنك وضع الرابط في موقع مايكروسوفت الرسمي المجاني <strong><code class="font-mono bg-white dark:bg-slate-800 px-1.5 py-0.5 rounded">pwabuilder.com</code></strong> أو موقع <strong><code class="font-mono bg-white dark:bg-slate-800 px-1.5 py-0.5 rounded">webintoapp.com</code></strong> وسيقوم بتحويل رابطك خلال دقيقة واحدة إلى ملف <strong>APK</strong> جاهز للتثبيت أو الرفع على Google Play!
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                <button type="button" onclick="copyGroupShareLink()" class="flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-primary-50 hover:bg-primary-100 dark:bg-primary-950/70 text-primary-700 dark:text-primary-300 font-bold text-xs transition">
+                    <i class="ph-bold ph-share-network text-base"></i>
+                    <span>نسخ رابط التطبيق لإرساله للمجموعة</span>
+                </button>
+                <button type="button" onclick="closeInstallAppModal()" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-slate-900 dark:bg-white text-white dark:text-slate-900 transition">
+                    فهمت، إغلاق
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <!-- PIN Modal -->
+    <div id="pinModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-3xl rounded-b-none sm:rounded-3xl max-w-sm w-full p-6 shadow-2xl animate-pop space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-primary-100 dark:bg-primary-950 text-primary-600 dark:text-primary-400 flex items-center justify-center text-2xl"><i class="ph-fill ph-lock-key"></i></div>
+                <div>
+                    <h3 id="pinTitle" class="text-lg font-bold text-slate-900 dark:text-white">رمز PIN</h3>
+                    <p id="pinHint" class="text-xs text-slate-500 dark:text-slate-400"></p>
+                </div>
+            </div>
+            <form onsubmit="submitPinForm(event)" class="space-y-3">
+                <input type="password" id="pinInput" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" dir="ltr"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-center text-2xl tracking-[0.5em] focus:outline-none focus:ring-2 focus:ring-primary-500" placeholder="••••">
+                <p id="pinError" class="text-xs text-rose-600 dark:text-rose-400 min-h-[1rem]"></p>
+                <div class="flex gap-2">
+                    <button type="submit" class="tap-44 flex-1 rounded-xl bg-primary-600 hover:bg-primary-700 text-white font-bold text-sm">تأكيد</button>
+                    <button type="button" onclick="closePinModal()" class="tap-44 px-5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm">إلغاء</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="toastNotification" class="fixed bottom-5 left-5 right-5 sm:right-auto z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-semibold">
+        <i class="ph-fill ph-check-circle text-primary-400 dark:text-primary-600 text-xl"></i>
+        <span id="toastMessage">تم الحفظ بنجاح</span>
+    </div>
+
+    <script>
+        // Arabic Days of the Week (Sunday to Saturday)
+        const DAYS_AR = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+
+        // Available Icons for Habits
+        const AVAILABLE_ICONS = [
+            '🕌', '📿', '🤲', '📖', '💧', '🚶‍♂️',
+            '🌙', '🏋️‍♂️', '🥗', '💻', '✍️', '🎯'
+        ];
+
+        // Available Avatars for Members
+        const AVAILABLE_AVATARS = [
+            '🦁', '🦅', '🐎', '🌟', '🚀', '⚡',
+            '🛡️', '👑', '🌴', '💎', '🧭', '🔥'
+        ];
+
+        // Available Color Themes for Habits
+        const AVAILABLE_COLORS = [
+            { id: 'emerald', name: 'زمردي', hex: '#10b981', bgLight: 'bg-emerald-100 text-emerald-700', bgDark: 'dark:bg-emerald-950/70 dark:text-emerald-300', checkBg: 'bg-emerald-500 border-emerald-500' },
+            { id: 'blue', name: 'أزرق', hex: '#3b82f6', bgLight: 'bg-blue-100 text-blue-700', bgDark: 'dark:bg-blue-950/70 dark:text-blue-300', checkBg: 'bg-blue-500 border-blue-500' },
+            { id: 'amber', name: 'كهرماني', hex: '#f59e0b', bgLight: 'bg-amber-100 text-amber-700', bgDark: 'dark:bg-amber-950/70 dark:text-amber-300', checkBg: 'bg-amber-500 border-amber-500' },
+            { id: 'purple', name: 'بنفسجي', hex: '#8b5cf6', bgLight: 'bg-purple-100 text-purple-700', bgDark: 'dark:bg-purple-950/70 dark:text-purple-300', checkBg: 'bg-purple-500 border-purple-500' },
+            { id: 'rose', name: 'وردي', hex: '#f43f5e', bgLight: 'bg-rose-100 text-rose-700', bgDark: 'dark:bg-rose-950/70 dark:text-rose-300', checkBg: 'bg-rose-500 border-rose-500' }
+        ];
+
+        // Shared Habits Template (All 10 members follow this same table)
+        const DEFAULT_HABIT_TEMPLATES = [
+            { id: 'habit-prayer', name: 'المحافظة على الصلوات الخمس في وقتها', shortName: 'الصلوات الخمس', category: 'عبادات', icon: '🕌', color: 'emerald', target: 7 },
+            { id: 'habit-adhkar', name: 'أذكار الصباح والمساء', shortName: 'الأذكار', category: 'عبادات', icon: '📿', color: 'amber', target: 7 },
+            { id: 'habit-quran', name: 'قراءة الورد اليومي من القرآن الكريم', shortName: 'ورد القرآن', category: 'عبادات', icon: '📖', color: 'emerald', target: 7 },
+            { id: 'habit-1', name: 'شرب 8 أكواب ماء', shortName: 'شرب الماء', category: 'صحة', icon: '💧', color: 'blue', target: 7 },
+            { id: 'habit-2', name: 'قراءة 20 دقيقة', shortName: 'القراءة', category: 'ثقافة', icon: '✍️', color: 'purple', target: 7 },
+            { id: 'habit-3', name: 'المشي 30 دقيقة', shortName: 'المشي', category: 'صحة', icon: '🚶‍♂️', color: 'amber', target: 5 },
+            { id: 'habit-4', name: 'النوم مبكراً', shortName: 'النوم مبكراً', category: 'أسلوب حياة', icon: '🌙', color: 'rose', target: 7 }
+        ];
+
+        // Default 10 Participants with realistic progress variations
+        function buildDefaultMembers() {
+            const namesAndAvatars = [
+                { id: 'm-1', name: 'أحمد', avatar: '🦁', profileType: 'full' },
+                { id: 'm-2', name: 'محمد', avatar: '🦅', profileType: 'full' },
+                { id: 'm-3', name: 'عبدالله', avatar: '👑', profileType: 'full' },
+                { id: 'm-4', name: 'سلمان', avatar: '🐎', profileType: 'partial_high' },
+                { id: 'm-5', name: 'خالد', avatar: '⚡', profileType: 'full' },
+                { id: 'm-6', name: 'فهد', avatar: '🌟', profileType: 'partial_mid' },
+                { id: 'm-7', name: 'عمر', avatar: '🛡️', profileType: 'partial_mid' },
+                { id: 'm-8', name: 'يوسف', avatar: '🚀', profileType: 'partial_low' },
+                { id: 'm-9', name: 'إبراهيم', avatar: '🌴', profileType: 'inactive_today' },
+                { id: 'm-10', name: 'فيصل', avatar: '💎', profileType: 'inactive_today' }
+            ];
+
+            return namesAndAvatars.map((item, idx) => {
+                const progress = {};
+                DEFAULT_HABIT_TEMPLATES.forEach((h, hIdx) => {
+                    if (item.profileType === 'full') {
+                        // Completed all habits on Thursday (index 4) and most earlier days
+                        progress[h.id] = [true, true, true, true, true, idx % 2 === 0, false];
+                    } else if (item.profileType === 'partial_high') {
+                        progress[h.id] = [true, true, hIdx < 5, true, hIdx < 5, false, false];
+                    } else if (item.profileType === 'partial_mid') {
+                        progress[h.id] = [true, hIdx < 4, true, hIdx < 4, hIdx < 3, false, false];
+                    } else if (item.profileType === 'partial_low') {
+                        progress[h.id] = [hIdx < 3, true, false, hIdx < 3, hIdx === 0, false, false];
+                    } else {
+                        // Did not log anything on Thursday (index 4) yet
+                        progress[h.id] = [true, hIdx < 4, true, hIdx < 3, false, false, false];
+                    }
+                });
+
+                return {
+                    id: item.id,
+                    name: item.name,
+                    avatar: item.avatar,
+                    progress
+                };
+            });
+        }
+
+        const STORAGE_KEY = 'muwazib_group_tracker_v4';
+        const DARK_MODE_KEY = 'muwazib_dark_mode';
+        const COLOR_THEME_KEY = 'muwazib_color_theme';
+        const CLOUD_CONFIG_KEY = 'muwazib_cloud_config_v1';
+
+        // Cloud Sync State
+        let cloudConfig = {
+            enabled: false,
+            dbUrl: '',
+            roomId: 'muwazib-group-1'
+        };
+        let cloudPollTimer = null;
+        let lastCloudTimestamp = 0;
+
+        // App State
+        let habitTemplates = [];
+        let members = [];
+        let currentView = 'admin'; // 'admin' or member.id ('m-1', 'm-2', ...)
+        let currentFilter = 'all';
+        let activeDayIndex = 4; // Thursday default so data looks rich right away
+
+        // Modal pickers state
+        let selectedIcon = AVAILABLE_ICONS[0];
+        let selectedColor = AVAILABLE_COLORS[0].id;
+        let selectedAvatar = AVAILABLE_AVATARS[0];
+        let currentColorTheme = 'emerald';
+
+        // Chart instances
+        let momentumChartInstance = null;
+        let donutChartInstance = null;
+        let groupComparisonChartInstance = null;
+
+        function loadState() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (parsed && Array.isArray(parsed.habitTemplates) && Array.isArray(parsed.members)) {
+                        habitTemplates = parsed.habitTemplates;
+                        members = parsed.members;
+                    } else {
+                        initDefaultData();
+                    }
+                } else {
+                    initDefaultData();
+                }
+            } catch (e) {
+                console.error('Error loading state:', e);
+                initDefaultData();
+            }
+
+            // Ensure every member has an array of 7 booleans for every habitTemplate
+            ensureMemberProgressIntegrity();
+
+            // Load Dark Mode
+            const savedDark = localStorage.getItem(DARK_MODE_KEY);
+            if (savedDark === 'dark') {
+                document.documentElement.classList.add('dark');
+                updateThemeIcon(true);
+            } else {
+                document.documentElement.classList.remove('dark');
+                updateThemeIcon(false);
+            }
+
+            // Load Color Palette Theme
+            const savedPalette = localStorage.getItem(COLOR_THEME_KEY) || 'emerald';
+            setColorTheme(savedPalette, false);
+
+            initCloudSyncSettings();
+        }
+
+        function initDefaultData() {
+            habitTemplates = JSON.parse(JSON.stringify(DEFAULT_HABIT_TEMPLATES));
+            members = buildDefaultMembers();
+        }
+
+        function ensureMemberProgressIntegrity() {
+            members.forEach(m => {
+                if (!m.progress) m.progress = {};
+                habitTemplates.forEach(h => {
+                    if (!Array.isArray(m.progress[h.id]) || m.progress[h.id].length !== 7) {
+                        m.progress[h.id] = [false, false, false, false, false, false, false];
+                    }
+                });
+            });
+        }
+
+        function saveState(pushToCloud = true) {
+            try {
+                const payload = {
+                    habitTemplates,
+                    members,
+                    updatedAt: Date.now()
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+                lastCloudTimestamp = payload.updatedAt;
+
+                if (pushToCloud && cloudConfig.enabled && cloudConfig.dbUrl) {
+                    pushStateToCloud();
+                }
+            } catch (e) {
+                console.error('Error saving state:', e);
+            }
+        }
+
+        function initCloudSyncSettings() {
+            try {
+                // Check URL query parameters first (so shared links auto-configure for the 10 members!)
+                const urlParams = new URLSearchParams(window.location.search);
+                const paramDb = urlParams.get('db');
+                const paramRoom = urlParams.get('room');
+                const paramMember = urlParams.get('member');
+
+                if (paramMember) {
+                    currentView = paramMember;
+                }
+
+                if (paramDb) {
+                    cloudConfig = {
+                        enabled: true,
+                        dbUrl: cleanFirebaseUrl(paramDb),
+                        roomId: (paramRoom || 'muwazib-group-1').trim()
+                    };
+                    localStorage.setItem(CLOUD_CONFIG_KEY, JSON.stringify(cloudConfig));
+                } else {
+                    const savedCloud = localStorage.getItem(CLOUD_CONFIG_KEY);
+                    if (savedCloud) {
+                        cloudConfig = JSON.parse(savedCloud);
+                    }
+                }
+
+                updateCloudStatusUI();
+
+                if (cloudConfig.enabled && cloudConfig.dbUrl) {
+                    startCloudPolling();
+                }
+            } catch (e) {
+                console.error('Error initializing cloud config:', e);
+            }
+        }
+
+        function cleanFirebaseUrl(url) {
+            let clean = url.trim().replace(/\/+$/, '');
+            if (clean.endsWith('.json')) {
+                clean = clean.replace(/\/[^\/]+\.json$/, '');
+            }
+            return clean;
+        }
+
+        // ===== Cloud sync v2: per-field merge instead of whole-state overwrite =====
+        // Each value is stored on its own path (members/<id>/progress/<habit>/<day>), and we
+        // send only what changed since the last successful sync (a multi-path PATCH).
+        // So two people ticking at the same time no longer erase each other.
+        const CLOUD_SYNC_KEY = 'muwazib_cloud_synced_v2';
+        const CLOUD_POLL_MS = 10000;
+        let cloudReady = false;          // first successful pull done
+        let lastSyncedFlat = null;       // what the cloud held when we last synced
+        let lastSeenRemoteStamp = null;
+        let cloudPushing = false;
+        let cloudPushAgain = false;
+        let cloudOfflineNotified = false;
+
+        function getCloudBase() {
+            const base = cleanFirebaseUrl(cloudConfig.dbUrl);
+            const safeRoom = encodeURIComponent(cloudConfig.roomId || 'muwazib-group-1');
+            return `${base}/muwazib_rooms/${safeRoom}`;
+        }
+        function getCloudEndpoint() { return getCloudBase() + '.json'; }
+        function cloudKeyEnc(k) { return encodeURIComponent(String(k)).replace(/\./g, '%2E'); }
+        function cloudKeyDec(k) { try { return decodeURIComponent(k); } catch (e) { return k; } }
+
+        function flattenInto(flat, path, v) {
+            if (v === undefined || v === null) return;
+            if (typeof v === 'object') {
+                Object.keys(v).forEach(k => flattenInto(flat, path + '/' + cloudKeyEnc(k), v[k]));
+            } else {
+                flat[path] = v;
+            }
+        }
+        function flattenState() {
+            const flat = { v: 2 };
+            habitTemplates.forEach((h, i) => {
+                const id = cloudKeyEnc(h.id);
+                flattenInto(flat, 'habitTemplates/' + id, h);
+                flat['habitTemplates/' + id + '/_o'] = i;
+            });
+            members.forEach((m, i) => {
+                const id = cloudKeyEnc(m.id);
+                flattenInto(flat, 'members/' + id, m);
+                flat['members/' + id + '/_o'] = i;
+            });
+            return flat;
+        }
+        function flattenRemote(data) {
+            const flat = {};
+            Object.keys(data).forEach(k => {
+                if (k === 'updatedAt') return;
+                if (k === 'v') { flat.v = data.v; return; }
+                if (k === 'habitTemplates' || k === 'members') flattenInto(flat, k, data[k]);
+            });
+            return flat;
+        }
+        function diffFlat(base, next) {
+            const changes = {};
+            Object.keys(next).forEach(k => { if (base[k] !== next[k]) changes[k] = next[k]; });
+            Object.keys(base).forEach(k => { if (!(k in next)) changes[k] = null; });
+            return changes;
+        }
+        function unflatten(flat) {
+            const root = {};
+            Object.keys(flat).forEach(p => {
+                const parts = p.split('/');
+                let cur = root;
+                for (let i = 0; i < parts.length - 1; i++) cur = cur[parts[i]] || (cur[parts[i]] = {});
+                cur[parts[parts.length - 1]] = flat[p];
+            });
+            return root;
+        }
+        function stateFromFlat(flat) {
+            const buckets = { habitTemplates: {}, members: {} };
+            Object.keys(flat).forEach(p => {
+                const parts = p.split('/');
+                const bucket = buckets[parts[0]];
+                if (!bucket || parts.length < 3) return;
+                const id = cloudKeyDec(parts[1]);
+                const obj = bucket[id] || (bucket[id] = {});
+                let cur = obj;
+                for (let i = 2; i < parts.length - 1; i++) {
+                    const k = cloudKeyDec(parts[i]);
+                    cur = cur[k] || (cur[k] = {});
+                }
+                cur[cloudKeyDec(parts[parts.length - 1])] = flat[p];
+            });
+            const toList = (bucket) => Object.keys(bucket).map(id => {
+                const o = bucket[id];
+                if (o.id === undefined) o.id = id;
+                return o;
+            }).sort((x, y) => (x._o ?? 1e9) - (y._o ?? 1e9)).map(o => { delete o._o; return o; });
+            const hs = toList(buckets.habitTemplates);
+            const ms = toList(buckets.members);
+            ms.forEach(m => {
+                const prog = {};
+                Object.keys(m.progress || {}).forEach(hid => {
+                    const src = m.progress[hid];
+                    prog[hid] = [0, 1, 2, 3, 4, 5, 6].map(d => !!src[d]);
+                });
+                m.progress = prog;
+            });
+            return { habitTemplates: hs, members: ms };
+        }
+
+        function persistSyncBase() {
+            try {
+                localStorage.setItem(CLOUD_SYNC_KEY, JSON.stringify({
+                    key: getCloudBase(), flat: lastSyncedFlat
+                }));
+            } catch (e) { /* ignore */ }
+        }
+        function loadSyncBase() {
+            try {
+                const raw = localStorage.getItem(CLOUD_SYNC_KEY);
+                if (!raw) return null;
+                const p = JSON.parse(raw);
+                return p && p.key === getCloudBase() && p.flat ? p.flat : null;
+            } catch (e) { return null; }
+        }
+        function hasPendingCloudChanges() {
+            return !!lastSyncedFlat && Object.keys(diffFlat(lastSyncedFlat, flattenState())).length > 0;
+        }
+        function writeLocalOnly() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify({ habitTemplates, members, updatedAt: Date.now() }));
+            } catch (e) { console.error(e); }
+        }
+
+        async function cloudInitialUpload() {
+            const flat = flattenState();
+            const body = Object.assign(unflatten(flat), { updatedAt: Date.now() });
+            const res = await fetch(getCloudEndpoint(), {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(body)
+            });
+            if (!res.ok) throw new Error('Cloud write failed');
+            lastSyncedFlat = flat;
+            lastSeenRemoteStamp = null;
+            persistSyncBase();
+        }
+
+        // Sends only the fields that changed. Retried automatically if it fails (offline).
+        async function pushStateToCloud() {
+            if (!cloudConfig.enabled || !cloudConfig.dbUrl || !lastSyncedFlat) return;
+            if (cloudPushing) { cloudPushAgain = true; return; }
+            cloudPushing = true;
+            try {
+                do {
+                    cloudPushAgain = false;
+                    const next = flattenState();
+                    const changes = diffFlat(lastSyncedFlat, next);
+                    if (!Object.keys(changes).length) break;
+                    updateCloudStatusUI('syncing');
+                    const res = await fetch(getCloudEndpoint(), {
+                        method: 'PATCH',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(Object.assign({}, changes, { updatedAt: Date.now() }))
+                    });
+                    if (!res.ok) throw new Error('Cloud write failed');
+                    lastSyncedFlat = next;
+                    lastSeenRemoteStamp = null; // force a full read next poll (others may have written too)
+                    persistSyncBase();
+                } while (cloudPushAgain);
+                cloudOfflineNotified = false;
+                updateCloudStatusUI('connected');
+            } catch (err) {
+                console.error('Cloud push error:', err);
+                updateCloudStatusUI('error');
+                if (!cloudOfflineNotified) {
+                    cloudOfflineNotified = true;
+                    showToast('لا يوجد اتصال الآن. تعديلاتك محفوظة وستُرسل تلقائياً عند عودة الاتصال');
+                }
+            } finally {
+                cloudPushing = false;
+            }
+        }
+
+        async function pullStateFromCloud(forceNotify = false) {
+            if (!cloudConfig.enabled || !cloudConfig.dbUrl) return;
+            try {
+                // Retry any unsent local changes first
+                if (hasPendingCloudChanges() && !cloudPushing) await pushStateToCloud();
+
+                // Cheap check: read only the tiny updatedAt value; skip the full download if unchanged
+                if (cloudReady && !forceNotify && lastSeenRemoteStamp !== null && !hasPendingCloudChanges()) {
+                    const r = await fetch(getCloudBase() + '/updatedAt.json');
+                    if (!r.ok) throw new Error('Cloud read failed');
+                    const stamp = await r.json();
+                    if (stamp !== null && stamp === lastSeenRemoteStamp) {
+                        updateCloudStatusUI('connected');
+                        return;
+                    }
+                }
+
+                const res = await fetch(getCloudEndpoint());
+                if (!res.ok) throw new Error('Cloud read failed');
+                const data = await res.json();
+
+                if (data === null) {
+                    // Empty room: upload what we have
+                    await cloudInitialUpload();
+                    cloudReady = true;
+                    updateCloudStatusUI('connected');
+                    return;
+                }
+
+                if (data.v !== 2) {
+                    if (Array.isArray(data.habitTemplates) && Array.isArray(data.members)) {
+                        // Room written by the old app version: adopt it, then upgrade the room format once
+                        habitTemplates = data.habitTemplates;
+                        members = data.members;
+                        ensureMemberProgressIntegrity();
+                        writeLocalOnly();
+                        await cloudInitialUpload();
+                        cloudReady = true;
+                        renderApp();
+                        updateCloudStatusUI('connected');
+                        showToast('تمت ترقية قاعدة البيانات لنظام المزامنة الجديد. حدّث التطبيق عند بقية المشاركين');
+                        return;
+                    }
+                    throw new Error('Unknown cloud format');
+                }
+
+                const remoteFlat = flattenRemote(data);
+                // Local changes not yet confirmed by the cloud stay on top of what we just read
+                const pending = lastSyncedFlat ? diffFlat(lastSyncedFlat, flattenState()) : {};
+                const merged = Object.assign({}, remoteFlat);
+                Object.keys(pending).forEach(k => {
+                    if (pending[k] === null) delete merged[k]; else merged[k] = pending[k];
+                });
+                const st = stateFromFlat(merged);
+                habitTemplates = st.habitTemplates;
+                members = st.members;
+                ensureMemberProgressIntegrity();
+                lastSyncedFlat = remoteFlat;
+                lastSeenRemoteStamp = data.updatedAt === undefined ? null : data.updatedAt;
+                cloudReady = true;
+                persistSyncBase();
+                writeLocalOnly();
+                renderApp();
+                if (Object.keys(pending).length) await pushStateToCloud();
+                updateCloudStatusUI('connected');
+                if (forceNotify) showToast('تم جلب أحدث بيانات المجموعة من السحابة بنجاح ☁️');
+            } catch (err) {
+                console.error('Cloud pull error:', err);
+                updateCloudStatusUI('error');
+                if (forceNotify) {
+                    showToast('تعذر الاتصال بقاعدة البيانات، تأكد من صحة رابط Firebase');
+                }
+            }
+        }
+
+        function stopCloudPolling() {
+            if (cloudPollTimer) clearTimeout(cloudPollTimer);
+            cloudPollTimer = null;
+        }
+
+        // Polls every 10s while the app is visible, pauses while hidden, refreshes on return / reconnect.
+        function startCloudPolling() {
+            stopCloudPolling();
+            cloudReady = false;
+            lastSeenRemoteStamp = null;
+            lastSyncedFlat = loadSyncBase();
+            const loop = async () => {
+                if (!cloudConfig.enabled || !cloudConfig.dbUrl) return;
+                if (!document.hidden) await pullStateFromCloud(false);
+                cloudPollTimer = setTimeout(loop, document.hidden ? 60000 : CLOUD_POLL_MS);
+            };
+            loop();
+        }
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden && cloudConfig.enabled && cloudConfig.dbUrl) pullStateFromCloud(false);
+        });
+        window.addEventListener('online', () => {
+            if (cloudConfig.enabled && cloudConfig.dbUrl) pullStateFromCloud(false);
+        });
+
+        function updateCloudStatusUI(stateOverride = null) {
+            const btn = document.getElementById('cloudSyncStatusBtn');
+            const dot = document.getElementById('cloudStatusDot');
+            const txt = document.getElementById('cloudStatusText');
+            if (!btn || !dot || !txt) return;
+
+            if (!cloudConfig.enabled || !cloudConfig.dbUrl) {
+                btn.className = 'flex items-center gap-2 px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-xs font-bold transition shadow-sm';
+                dot.className = 'w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse';
+                txt.textContent = 'وضع محلي (فعّل السحابة)';
+                return;
+            }
+
+            if (stateOverride === 'error') {
+                btn.className = 'flex items-center gap-2 px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 text-xs font-bold transition shadow-sm';
+                dot.className = 'w-2.5 h-2.5 rounded-full bg-rose-500';
+                txt.textContent = 'خطأ في الاتصال السحابي';
+            } else if (stateOverride === 'syncing') {
+                txt.textContent = 'جاري المزامنة...';
+            } else {
+                btn.className = 'flex items-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-xs font-bold transition shadow-sm';
+                dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping';
+                txt.textContent = 'متصل بالسحابة أونلاين';
+            }
+        }
+
+        function openCloudSyncModal() {
+            const modal = document.getElementById('cloudSyncModal');
+            document.getElementById('firebaseDbUrlInput').value = cloudConfig.dbUrl || '';
+            document.getElementById('cloudRoomIdInput').value = cloudConfig.roomId || 'muwazib-group-1';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCloudSyncModal() {
+            const modal = document.getElementById('cloudSyncModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveCloudConfig(event) {
+            event.preventDefault();
+            const rawUrl = document.getElementById('firebaseDbUrlInput').value.trim();
+            const roomId = document.getElementById('cloudRoomIdInput').value.trim() || 'muwazib-group-1';
+
+            if (!rawUrl) {
+                showToast('يرجى إدخال رابط قاعدة بيانات Firebase أولاً');
+                return;
+            }
+
+            cloudConfig = {
+                enabled: true,
+                dbUrl: cleanFirebaseUrl(rawUrl),
+                roomId
+            };
+            localStorage.setItem(CLOUD_CONFIG_KEY, JSON.stringify(cloudConfig));
+            updateCloudStatusUI('connected');
+            startCloudPolling();
+            closeCloudSyncModal();
+            showToast('تم تفعيل المزامنة السحابية أونلاين بنجاح! ☁️🚀');
+        }
+
+        function disconnectCloudSync() {
+            stopCloudPolling();
+            lastSyncedFlat = null; cloudReady = false;
+            cloudConfig.enabled = false;
+            localStorage.setItem(CLOUD_CONFIG_KEY, JSON.stringify(cloudConfig));
+            updateCloudStatusUI();
+            closeCloudSyncModal();
+            showToast('تم إيقاف المزامنة السحابية والعودة للوضع المحلي');
+        }
+
+        function syncNowFromCloud() {
+            if (!cloudConfig.enabled || !cloudConfig.dbUrl) {
+                showToast('فعّل رابط السحابة أولاً للمزامنة');
+                return;
+            }
+            pullStateFromCloud(true);
+        }
+
+        function copyGroupShareLink() {
+            const url = new URL(window.location.href);
+            if (cloudConfig.enabled && cloudConfig.dbUrl) {
+                url.searchParams.set('db', cloudConfig.dbUrl);
+                url.searchParams.set('room', cloudConfig.roomId);
+            }
+            if (currentView !== 'admin') {
+                url.searchParams.set('member', currentView);
+            } else {
+                url.searchParams.delete('member');
+            }
+
+            const tempInput = document.createElement('input');
+            tempInput.value = url.toString();
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const targetText = currentView === 'admin' ? 'رابط المجموعة العام' : 'الرابط المباشر لصفحة المشارك';
+            showToast(`تم نسخ ${targetText} إلى الحافظة 🔗`);
+        }
+
+        /**
+         * Changes the entire app's primary color theme (Emerald, Blue, Purple, Amber, Rose, Cyan)
+         */
+        function setColorTheme(themeName, notify = true) {
+            currentColorTheme = themeName;
+            document.documentElement.setAttribute('data-theme', themeName);
+            localStorage.setItem(COLOR_THEME_KEY, themeName);
+
+            // Highlight active dot in header
+            ['emerald', 'blue', 'purple', 'amber', 'rose', 'cyan'].forEach(t => {
+                const btn = document.getElementById(`theme-dot-${t}`);
+                if (!btn) return;
+                if (t === themeName) {
+                    btn.classList.add('ring-2', 'ring-offset-2', 'ring-slate-900', 'dark:ring-white', 'scale-110');
+                } else {
+                    btn.classList.remove('ring-2', 'ring-offset-2', 'ring-slate-900', 'dark:ring-white', 'scale-110');
+                }
+            });
+
+            renderApp();
+            if (notify) {
+                showToast('تم تغيير لون المظهر بنجاح 🎨');
+            }
+        }
+
+        let deferredPwaPrompt = null;
+
+        function generateAppIconDataUrl() {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <defs>
+                    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#059669"/>
+                        <stop offset="100%" stop-color="#047857"/>
+                    </linearGradient>
+                </defs>
+                <rect width="512" height="512" rx="115" fill="url(#g)"/>
+                <circle cx="256" cy="256" r="190" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="12"/>
+                <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="220">🕌</text>
+            </svg>`;
+            return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+        }
+
+        function initPWAFeatures() {
+            try {
+                // Offline support: register the service worker (works on https and localhost)
+                if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+                    navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW registration failed:', err));
+                }
+
+                // Listen for native Android/Chrome/Edge install prompt
+                window.addEventListener('beforeinstallprompt', (e) => {
+                    e.preventDefault();
+                    deferredPwaPrompt = e;
+                    const directBox = document.getElementById('directPwaInstallBox');
+                    if (directBox) directBox.classList.remove('hidden');
+                });
+            } catch (err) {
+                console.warn('PWA init warning:', err);
+            }
+        }
+
+        function openInstallAppModal() {
+            const modal = document.getElementById('installAppModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeInstallAppModal() {
+            const modal = document.getElementById('installAppModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        async function triggerDirectPwaInstall() {
+            if (!deferredPwaPrompt) {
+                showToast('اتبع خطوات التثبيت الموضحة حسب نوع جوالك 📲');
+                return;
+            }
+            deferredPwaPrompt.prompt();
+            const { outcome } = await deferredPwaPrompt.userChoice;
+            if (outcome === 'accepted') {
+                showToast('جاري تثبيت تطبيق مُواظِب على جهازك 🎉');
+                deferredPwaPrompt = null;
+                document.getElementById('directPwaInstallBox')?.classList.add('hidden');
+                closeInstallAppModal();
+            }
+        }
+
+        function getPrimaryHex() {
+            const styles = getComputedStyle(document.documentElement);
+            return styles.getPropertyValue('--theme-hex').trim() || '#10b981';
+        }
+
+        /**
+         * Calculates streak for a 7-day boolean array
+         */
+        function calculateHabitStreaks(daysArray, todayIdx) {
+            let maxStreak = 0;
+            let currentRun = 0;
+            for (let i = 0; i < 7; i++) {
+                if (daysArray[i]) {
+                    currentRun++;
+                    if (currentRun > maxStreak) maxStreak = currentRun;
+                } else {
+                    currentRun = 0;
+                }
+            }
+
+            let activeStreak = 0;
+            let startCheckIndex = daysArray[todayIdx] ? todayIdx : todayIdx - 1;
+            for (let i = startCheckIndex; i >= 0; i--) {
+                if (daysArray[i]) {
+                    activeStreak++;
+                } else {
+                    break;
+                }
+            }
+
+            return {
+                activeStreak,
+                maxStreak,
+                completedCount: daysArray.filter(Boolean).length
+            };
+        }
+
+        /**
+         * Computes aggregated stats for a given member across all shared habits
+         */
+        function computeMemberSummary(member) {
+            const totalHabits = habitTemplates.length;
+            const totalPossibleWeek = totalHabits * 7;
+
+            let todayCompleted = 0;
+            let weekCompleted = 0;
+            let bestHabitStreak = 0;
+            let bestHabitName = 'لا توجد بيانات';
+
+            habitTemplates.forEach(h => {
+                const days = member.progress[h.id] || [false, false, false, false, false, false, false];
+                const stats = calculateHabitStreaks(days, activeDayIndex);
+                if (days[activeDayIndex]) todayCompleted++;
+                weekCompleted += stats.completedCount;
+                if (stats.maxStreak > bestHabitStreak) {
+                    bestHabitStreak = stats.maxStreak;
+                    bestHabitName = h.name;
+                }
+            });
+
+            // Calculate consecutive days where member completed at least 50% of habits
+            let memberDayStreak = 0;
+            let run = 0;
+            for (let d = 0; d < 7; d++) {
+                const doneOnDay = habitTemplates.filter(h => (member.progress[h.id] || [])[d]).length;
+                if (totalHabits > 0 && doneOnDay >= Math.ceil(totalHabits * 0.5)) {
+                    run++;
+                    if (run > memberDayStreak) memberDayStreak = run;
+                } else {
+                    run = 0;
+                }
+            }
+
+            const weekRate = totalPossibleWeek > 0 ? Math.round((weekCompleted / totalPossibleWeek) * 100) : 0;
+            const todayRate = totalHabits > 0 ? Math.round((todayCompleted / totalHabits) * 100) : 0;
+
+            return {
+                totalHabits,
+                todayCompleted,
+                todayRate,
+                weekCompleted,
+                totalPossibleWeek,
+                weekRate,
+                bestHabitStreak,
+                bestHabitName,
+                memberDayStreak
+            };
+        }
+
+        function toggleHeaderMenu() {
+            const panel = document.getElementById('headerMore');
+            const btn = document.getElementById('headerMenuBtn');
+            const icon = document.getElementById('headerMenuIcon');
+            if (!panel) return;
+            const open = panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !open);
+            panel.classList.toggle('flex', open);
+            if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (icon) icon.className = open ? 'ph-bold ph-x text-xl' : 'ph-bold ph-list text-xl';
+        }
+
+        function renderAdminMobileCards(filteredSummaries, dayName) {
+            const list = document.getElementById('adminMobileList');
+            if (!list) return;
+            list.innerHTML = '';
+            if (!filteredSummaries.length) {
+                list.innerHTML = '<div class="py-8 text-center text-sm text-slate-400">لا يوجد أشخاص مطابقون</div>';
+                return;
+            }
+            filteredSummaries.forEach(({ member, stats }, idx) => {
+                const rank = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : String(idx + 1);
+                const full = stats.totalHabits > 0 && stats.todayCompleted === stats.totalHabits;
+                const badgeCls = full
+                    ? 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300'
+                    : stats.todayCompleted > 0
+                        ? 'bg-amber-100 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300'
+                        : 'bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300';
+                const badgeTxt = full ? 'مكتمل' : stats.todayCompleted > 0 ? 'جزئي' : 'لم يسجل';
+                let btns = '';
+                habitTemplates.forEach(h => {
+                    const on = (member.progress[h.id] || [])[activeDayIndex];
+                    btns += `
+                        <button type="button" onclick="toggleMemberHabit('${member.id}', '${h.id}', ${activeDayIndex})"
+                            aria-pressed="${on ? 'true' : 'false'}" aria-label="${escapeHtml(h.name)}"
+                            class="m-day-btn flex flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1.5 border text-center transition ${on ? 'bg-emerald-500 border-emerald-500 text-white shadow-sm' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">
+                            <span class="text-base leading-none">${h.icon}</span>
+                            <span class="text-[10px] leading-tight font-bold w-full truncate">${escapeHtml(h.shortName || h.name)}</span>
+                        </button>`;
+                });
+                const card = document.createElement('div');
+                card.className = 'rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-3 shadow-sm space-y-3';
+                card.innerHTML = `
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-6 text-center text-sm font-bold text-slate-500">${rank}</span>
+                        <span class="w-10 h-10 shrink-0 rounded-xl bg-primary-50 dark:bg-primary-950/70 flex items-center justify-center text-xl border border-primary-100 dark:border-primary-900">${member.avatar || '👤'}</span>
+                        <div class="min-w-0 flex-1">
+                            <button onclick="switchView('${member.id}')" class="font-bold text-slate-900 dark:text-white text-right block max-w-full truncate">${escapeHtml(member.name)}</button>
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400">🔥 ${stats.memberDayStreak} أيام • الأسبوع ${stats.weekRate}%</p>
+                        </div>
+                        <span class="shrink-0 px-2.5 py-1 rounded-full text-xs font-bold ${badgeCls}">${badgeTxt} ${stats.todayCompleted}/${stats.totalHabits}</span>
+                    </div>
+                    <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-primary-500 rounded-full" style="width: ${stats.weekRate}%"></div>
+                    </div>
+                    <p class="text-[11px] text-slate-400">عادات اليوم (${dayName}): اضغط للتسجيل</p>
+                    <div class="grid grid-cols-3 min-[400px]:grid-cols-4 gap-2">${btns}</div>
+                    <div class="flex gap-2">
+                        <button onclick="switchView('${member.id}')" class="tap-44 flex-1 inline-flex items-center justify-center gap-1 px-3 rounded-xl bg-primary-50 text-primary-700 dark:bg-primary-950/70 dark:text-primary-300 text-xs font-bold">فتح الجدول <i class="ph-bold ph-arrow-up-left"></i></button>
+                        <button onclick="openMemberModal('${member.id}')" class="tap-44 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">تعديل الاسم</button>
+                    </div>`;
+                list.appendChild(card);
+            });
+        }
+
+        function renderPersonalMobileCard(member, habit, daysArray, colorObj, stats, targetNum, progressPct, displayStreak) {
+            const list = document.getElementById('habitsMobileList');
+            if (!list) return;
+            let dayBtns = '';
+            for (let d = 0; d < 7; d++) {
+                const on = daysArray[d];
+                const isToday = d === activeDayIndex;
+                const cls = on
+                    ? `${colorObj.checkBg} border-transparent text-white shadow-sm`
+                    : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-transparent';
+                dayBtns += `
+                    <div class="flex flex-col items-center gap-1 min-w-0">
+                        <span class="text-[10px] font-bold ${isToday ? 'text-primary-600 dark:text-primary-400' : 'text-slate-400'}">${DAYS_AR[d].replace(/^ال/, '')}</span>
+                        <button type="button" onclick="toggleMemberHabit('${member.id}', '${habit.id}', ${d})"
+                            aria-pressed="${on ? 'true' : 'false'}" aria-label="${DAYS_AR[d]}"
+                            class="day-btn m-day-btn w-full rounded-xl border-2 inline-flex items-center justify-center text-lg ${cls} ${isToday ? 'ring-2 ring-primary-500/50 ring-offset-1 dark:ring-offset-slate-900' : ''}">
+                            <i class="ph-bold ph-check"></i>
+                        </button>
+                    </div>`;
+            }
+            const card = document.createElement('div');
+            card.className = 'rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-3 shadow-sm space-y-3';
+            card.innerHTML = `
+                <div class="flex items-start gap-3">
+                    <div class="w-11 h-11 shrink-0 rounded-2xl ${colorObj.bgLight} ${colorObj.bgDark} flex items-center justify-center text-2xl shadow-sm">${habit.icon}</div>
+                    <div class="min-w-0 flex-1">
+                        <p class="font-bold text-slate-900 dark:text-white text-base leading-snug">${escapeHtml(habit.name)}</p>
+                        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mt-0.5">
+                            <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-medium">${escapeHtml(habit.category)}</span>
+                            <span class="text-xs text-slate-400">الهدف: ${targetNum} أيام</span>
+                        </div>
+                    </div>
+                    <div class="flex shrink-0">
+                        <button onclick="openHabitModal('${habit.id}')" aria-label="تعديل العادة" class="tap-44 inline-flex items-center justify-center rounded-lg text-slate-400 hover:text-primary-600"><i class="ph-bold ph-pencil-simple text-lg"></i></button>
+                        <button onclick="deleteHabit('${habit.id}')" aria-label="حذف العادة" class="tap-44 inline-flex items-center justify-center rounded-lg text-slate-400 hover:text-rose-600"><i class="ph-bold ph-trash text-lg"></i></button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-7 gap-1">${dayBtns}</div>
+                <div class="flex items-center gap-3">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border text-xs font-bold ${displayStreak >= 3 ? 'bg-amber-50 dark:bg-amber-950/70 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800/80' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'}">
+                        <span class="${displayStreak > 0 ? 'flame-active' : 'opacity-40'}">🔥</span> ${displayStreak} ${displayStreak >= 3 && displayStreak <= 10 ? 'أيام' : 'يوم'}
+                    </span>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between text-xs mb-1"><span class="font-bold text-slate-700 dark:text-slate-300">${progressPct}%</span><span class="text-slate-400">${stats.completedCount}/${targetNum}</span></div>
+                        <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden"><div class="h-full rounded-full" style="width: ${progressPct}%; background-color: ${colorObj.hex}"></div></div>
+                    </div>
+                </div>`;
+            list.appendChild(card);
+        }
+
+        // ===== Soft PIN lock per member =====
+        // Stops accidental or casual edits of someone else's page. Not real security:
+        // the Firebase database itself is still open to anyone who has its URL.
+        const UNLOCK_KEY = 'muwazib_unlocked_v1';
+        let pinMode = null, pinMemberId = null, pinAfter = null;
+
+        function getUnlocked() { try { return JSON.parse(localStorage.getItem(UNLOCK_KEY) || '[]'); } catch (e) { return []; } }
+        function setUnlocked(id, on) {
+            const set = new Set(getUnlocked());
+            if (on) set.add(id); else set.delete(id);
+            localStorage.setItem(UNLOCK_KEY, JSON.stringify([...set]));
+        }
+        async function hashPin(pin, salt) {
+            const data = new TextEncoder().encode(salt + ':' + pin);
+            if (window.crypto && crypto.subtle) {
+                const buf = await crypto.subtle.digest('SHA-256', data);
+                return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+            }
+            let h = 5381; for (const b of data) h = ((h << 5) + h + b) >>> 0; // fallback if crypto is unavailable
+            return 'f' + h.toString(16);
+        }
+        function ensureUnlocked(memberId, after) {
+            const m = members.find(x => x.id === memberId);
+            if (!m || !m.pinHash || getUnlocked().includes(memberId)) return true;
+            openPinModal('unlock', memberId, after);
+            return false;
+        }
+        function openPinModal(mode, memberId, after) {
+            pinMode = mode; pinMemberId = memberId; pinAfter = after || null;
+            const m = members.find(x => x.id === memberId);
+            const titles = { unlock: 'صفحة مقفلة', set: 'تعيين رمز PIN', remove: 'إزالة القفل' };
+            const hints = {
+                unlock: `أدخل رمز ${m ? m.name : ''} للتعديل`,
+                set: 'من 4 إلى 6 أرقام. لن يستطيع أحد التعديل على صفحتك بدونه',
+                remove: 'أدخل الرمز الحالي لإزالة القفل'
+            };
+            document.getElementById('pinTitle').textContent = titles[mode];
+            document.getElementById('pinHint').textContent = hints[mode];
+            document.getElementById('pinError').textContent = '';
+            const input = document.getElementById('pinInput');
+            input.value = '';
+            const modal = document.getElementById('pinModal');
+            modal.classList.remove('hidden'); modal.classList.add('flex');
+            setTimeout(() => input.focus(), 50);
+        }
+        function closePinModal() {
+            const modal = document.getElementById('pinModal');
+            modal.classList.add('hidden'); modal.classList.remove('flex');
+            pinMode = null; pinAfter = null;
+        }
+        async function submitPinForm(event) {
+            event.preventDefault();
+            const pin = document.getElementById('pinInput').value.trim();
+            const err = document.getElementById('pinError');
+            const m = members.find(x => x.id === pinMemberId);
+            if (!m) { closePinModal(); return; }
+            if (!/^[0-9]{4,6}$/.test(pin)) { err.textContent = 'الرمز يجب أن يكون من 4 إلى 6 أرقام'; return; }
+            if (pinMode === 'set') {
+                const salt = Math.random().toString(36).slice(2, 10);
+                m.pinSalt = salt;
+                m.pinHash = await hashPin(pin, salt);
+                setUnlocked(m.id, true);
+                saveState(); closePinModal(); renderApp();
+                showToast('تم قفل صفحتك برمز PIN 🔒');
+                return;
+            }
+            const ok = (await hashPin(pin, m.pinSalt || '')) === m.pinHash;
+            if (!ok) { err.textContent = 'الرمز غير صحيح'; return; }
+            if (pinMode === 'remove') {
+                delete m.pinHash; delete m.pinSalt;
+                setUnlocked(m.id, false);
+                saveState(); closePinModal(); renderApp();
+                showToast('تم إزالة القفل عن الصفحة');
+                return;
+            }
+            setUnlocked(m.id, true);
+            const after = pinAfter;
+            closePinModal();
+            renderApp();
+            if (after) after();
+        }
+        function openPinManage() {
+            const m = members.find(x => x.id === currentView);
+            if (!m) return;
+            openPinModal(m.pinHash ? 'remove' : 'set', m.id, null);
+        }
+        function updatePinButton(member) {
+            const btn = document.getElementById('pinManageBtn');
+            if (!btn) return;
+            const locked = !!member.pinHash;
+            btn.querySelector('span').textContent = locked ? 'إزالة قفل PIN' : 'قفل صفحتي بـ PIN';
+            btn.querySelector('i').className = locked ? 'ph-bold ph-lock-key-open text-lg' : 'ph-bold ph-lock-key text-lg';
+        }
+
+        function switchView(viewId) {
+            currentView = viewId;
+            renderApp();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderNavigationTabs() {
+            const container = document.getElementById('navigationTabsContainer');
+            container.innerHTML = '';
+
+            // 1. Main Control Dashboard Tab
+            const isAdmin = currentView === 'admin';
+            const adminBtn = document.createElement('button');
+            adminBtn.onclick = () => switchView('admin');
+            adminBtn.className = `shrink-0 flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+                isAdmin
+                    ? 'bg-primary-600 text-white shadow-md shadow-primary-600/25'
+                    : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-primary-50 dark:hover:bg-slate-700 border border-slate-200/80 dark:border-slate-700'
+            }`;
+            adminBtn.innerHTML = `
+                <i class="ph-fill ph-squares-four text-lg"></i>
+                <span>لوحة التحكم الرئيسية (الكل)</span>
+            `;
+            container.appendChild(adminBtn);
+
+            // Divider
+            const div = document.createElement('div');
+            div.className = 'h-6 w-px bg-slate-300 dark:bg-slate-700 shrink-0 mx-1';
+            container.appendChild(div);
+
+            // 2. Individual Member Tabs (10 Members)
+            members.forEach((member, idx) => {
+                const isSelected = currentView === member.id;
+                const summary = computeMemberSummary(member);
+                const isAllDoneToday = summary.totalHabits > 0 && summary.todayCompleted === summary.totalHabits;
+                const isZeroToday = summary.todayCompleted === 0;
+
+                let dotColor = 'bg-amber-400';
+                if (isAllDoneToday) dotColor = 'bg-emerald-500';
+                else if (isZeroToday) dotColor = 'bg-rose-500';
+
+                const btn = document.createElement('button');
+                btn.onclick = () => switchView(member.id);
+                btn.className = `shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+                    isSelected
+                        ? 'bg-primary-600 text-white shadow-md shadow-primary-600/25 ring-2 ring-primary-300 dark:ring-primary-800'
+                        : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200/70 dark:hover:bg-slate-700 border border-slate-200/80 dark:border-slate-700'
+                }`;
+
+                btn.innerHTML = `
+                    <span>${member.avatar || '👤'}</span>
+                    <span>${escapeHtml(member.name)}</span>
+                    <span class="w-2 h-2 rounded-full ${dotColor}" title="إنجاز اليوم: ${summary.todayCompleted}/${summary.totalHabits}"></span>
+                `;
+                container.appendChild(btn);
+            });
+        }
+
+        function renderApp() {
+            const selectEl = document.getElementById('activeDaySelect');
+            if (selectEl) selectEl.value = String(activeDayIndex);
+
+            renderNavigationTabs();
+
+            const adminView = document.getElementById('adminDashboardView');
+            const memberView = document.getElementById('memberPersonalView');
+
+            if (currentView === 'admin') {
+                adminView.classList.remove('hidden');
+                memberView.classList.add('hidden');
+                renderAdminDashboard();
+            } else {
+                adminView.classList.add('hidden');
+                memberView.classList.remove('hidden');
+                renderPersonalDashboard(currentView);
+            }
+        }
+
+        function renderAdminDashboard() {
+            const dayName = DAYS_AR[activeDayIndex];
+            document.getElementById('groupKpiDayName').textContent = dayName;
+            document.getElementById('adminTableDayTitle').textContent = `يوم ${dayName}`;
+
+            const summaries = members.map(m => ({
+                member: m,
+                stats: computeMemberSummary(m)
+            }));
+
+            // Categorize members for Today's Status
+            const fullDoneList = summaries.filter(s => s.stats.totalHabits > 0 && s.stats.todayCompleted === s.stats.totalHabits);
+            const partialDoneList = summaries.filter(s => s.stats.todayCompleted > 0 && s.stats.todayCompleted < s.stats.totalHabits);
+            const noneDoneList = summaries.filter(s => s.stats.todayCompleted === 0);
+
+            // Update Group KPI 1
+            document.getElementById('groupKpiDoneToday').textContent = `${fullDoneList.length}/${members.length}`;
+            document.getElementById('groupKpiRemainingText').textContent = fullDoneList.length === members.length
+                ? 'ما شاء الله! الجميع أتموا عاداتهم اليوم 🌟'
+                : `${partialDoneList.length} أنجزوا جزئياً و ${noneDoneList.length} لم يبدأوا بعد`;
+
+            // Update Group KPI 2 (Top Member)
+            const sortedByWeek = [...summaries].sort((a, b) => b.stats.weekCompleted - a.stats.weekCompleted);
+            if (sortedByWeek.length > 0) {
+                const top = sortedByWeek[0];
+                document.getElementById('groupKpiTopMember').textContent = `${top.member.avatar} ${top.member.name}`;
+                document.getElementById('groupKpiTopScore').textContent = `إنجاز أسبوعي ${top.stats.weekRate}% (${top.stats.weekCompleted} مهمة) 🔥`;
+            }
+
+            // Update Group KPI 3 (Average Rate)
+            const avgRate = summaries.length > 0
+                ? Math.round(summaries.reduce((acc, cur) => acc + cur.stats.weekRate, 0) / summaries.length)
+                : 0;
+            document.getElementById('groupKpiAvgRate').textContent = `${avgRate}%`;
+            document.getElementById('groupKpiAvgBar').style.width = `${avgRate}%`;
+
+            // Update Group KPI 4 (Inactive Today)
+            document.getElementById('groupKpiInactiveCount').textContent = noneDoneList.length;
+            document.getElementById('groupKpiInactiveNames').textContent = noneDoneList.length > 0
+                ? noneDoneList.map(x => x.member.name).join('، ')
+                : 'الجميع متفاعلون اليوم 👏';
+
+            // Populate the 3 Status Columns (Who did / Who didn't)
+            document.getElementById('badgeCountFull').textContent = fullDoneList.length;
+            document.getElementById('badgeCountPartial').textContent = partialDoneList.length;
+            document.getElementById('badgeCountNone').textContent = noneDoneList.length;
+
+            renderStatusColumnList('listDoneFull', fullDoneList, 'emerald', 'أتمّ كامل أهداف اليوم');
+            renderStatusColumnList('listDonePartial', partialDoneList, 'amber', 'قيد الإنجاز');
+            renderStatusColumnList('listDoneNone', noneDoneList, 'rose', 'لم يسجل أي عادة اليوم');
+
+            // Render Main Control Table Header
+            const theadRow = document.getElementById('adminTableHeaderRow');
+            let headerHtml = `
+                <th class="py-3.5 px-4 font-bold w-12 text-center">#</th>
+                <th class="py-3.5 px-4 font-bold w-48">اسم المشارك</th>
+                <th class="py-3.5 px-3 font-bold text-center w-32">حالة اليوم (${dayName})</th>
+            `;
+            habitTemplates.forEach(h => {
+                headerHtml += `
+                    <th class="py-3.5 px-2 font-bold text-center" title="${escapeHtml(h.name)}">
+                        <div class="flex flex-col items-center gap-0.5">
+                            <span class="text-base">${h.icon}</span>
+                            <span class="text-[11px] max-w-[70px] truncate">${escapeHtml(h.shortName || h.name)}</span>
+                        </div>
+                    </th>
+                `;
+            });
+            headerHtml += `
+                <th class="py-3.5 px-3 font-bold text-center w-28">سلسلة الالتزام</th>
+                <th class="py-3.5 px-4 font-bold text-center w-36">إنجاز الأسبوع</th>
+                <th class="py-3.5 px-3 font-bold text-center w-28">صفحته</th>
+            `;
+            theadRow.innerHTML = headerHtml;
+
+            // Render Main Control Table Body
+            const searchQuery = (document.getElementById('memberSearchInput')?.value || '').trim().toLowerCase();
+            const tbody = document.getElementById('adminMembersTableBody');
+            tbody.innerHTML = '';
+
+            // Sort table by weekly completion descending
+            const filteredSummaries = sortedByWeek.filter(item =>
+                item.member.name.toLowerCase().includes(searchQuery)
+            );
+
+            filteredSummaries.forEach((item, idx) => {
+                const { member, stats } = item;
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50/90 dark:hover:bg-slate-800/40 transition-colors';
+
+                // Status Badge
+                let statusBadge = '';
+                if (stats.totalHabits > 0 && stats.todayCompleted === stats.totalHabits) {
+                    statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">
+                        <i class="ph-bold ph-check-circle"></i> مكتمل (${stats.todayCompleted}/${stats.totalHabits})
+                    </span>`;
+                } else if (stats.todayCompleted > 0) {
+                    statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300">
+                        <i class="ph-bold ph-clock-countdown"></i> جزئي (${stats.todayCompleted}/${stats.totalHabits})
+                    </span>`;
+                } else {
+                    statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300">
+                        <i class="ph-bold ph-warning-circle"></i> لم يسجل (0/${stats.totalHabits})
+                    </span>`;
+                }
+
+                // Today's interactive habit toggles directly inside Admin Table
+                let habitCells = '';
+                habitTemplates.forEach(h => {
+                    const isChecked = (member.progress[h.id] || [])[activeDayIndex];
+                    habitCells += `
+                        <td class="py-3 px-1.5 text-center">
+                            <button onclick="toggleMemberHabit('${member.id}', '${h.id}', ${activeDayIndex})"
+                                title="${escapeHtml(member.name)} - ${escapeHtml(h.name)} (${dayName})"
+                                class="w-8 h-8 rounded-lg inline-flex items-center justify-center transition-all ${
+                                    isChecked
+                                        ? 'bg-emerald-500 text-white shadow-sm'
+                                        : 'bg-slate-100 dark:bg-slate-800 text-slate-300 dark:text-slate-600 hover:border border-slate-300'
+                                }">
+                                <i class="ph-bold ${isChecked ? 'ph-check text-sm' : 'ph-minus text-xs'}"></i>
+                            </button>
+                        </td>
+                    `;
+                });
+
+                const rankBadge = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}`;
+
+                tr.innerHTML = `
+                    <td class="py-3.5 px-4 text-center font-bold text-slate-500">${rankBadge}</td>
+                    <td class="py-3.5 px-4">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-primary-50 dark:bg-primary-950/70 flex items-center justify-center text-lg border border-primary-100 dark:border-primary-900">${member.avatar || '👤'}</span>
+                            <div>
+                                <button onclick="switchView('${member.id}')" class="font-bold text-slate-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 text-right block">
+                                    ${escapeHtml(member.name)}
+                                </button>
+                                <button onclick="openMemberModal('${member.id}')" class="text-[11px] text-slate-400 hover:text-primary-500">تعديل الاسم</button>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="py-3.5 px-3 text-center">${statusBadge}</td>
+                    ${habitCells}
+                    <td class="py-3.5 px-3 text-center">
+                        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800">
+                            🔥 ${stats.memberDayStreak} أيام
+                        </span>
+                    </td>
+                    <td class="py-3.5 px-4">
+                        <div class="flex flex-col gap-1">
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="font-bold text-slate-700 dark:text-slate-200">${stats.weekRate}%</span>
+                                <span class="text-slate-400">${stats.weekCompleted}/${stats.totalPossibleWeek}</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary-500 rounded-full transition-all duration-500" style="width: ${stats.weekRate}%"></div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="py-3.5 px-3 text-center">
+                        <button onclick="switchView('${member.id}')" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-primary-50 hover:bg-primary-600 text-primary-700 hover:text-white dark:bg-primary-950/70 dark:text-primary-300 dark:hover:bg-primary-600 dark:hover:text-white text-xs font-bold transition">
+                            <span>فتح الجدول</span>
+                            <i class="ph-bold ph-arrow-up-left"></i>
+                        </button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            renderAdminMobileCards(filteredSummaries, dayName);
+            renderGroupComparisonChart(sortedByWeek);
+        }
+
+        function renderStatusColumnList(containerId, list, colorName, emptySubtext) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+
+            if (list.length === 0) {
+                container.innerHTML = `
+                    <div class="py-8 text-center text-xs text-slate-400">
+                        لا يوجد أشخاص في هذه القائمة حالياً
+                    </div>
+                `;
+                return;
+            }
+
+            list.forEach(({ member, stats }) => {
+                const div = document.createElement('div');
+                div.className = 'flex items-center justify-between p-2.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 hover:border-primary-300 transition cursor-pointer';
+                div.onclick = () => switchView(member.id);
+
+                div.innerHTML = `
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-xl">${member.avatar || '👤'}</span>
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">${escapeHtml(member.name)}</p>
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400">اليوم: ${stats.todayCompleted}/${stats.totalHabits} • الأسبوع: ${stats.weekRate}%</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-bold text-primary-600 dark:text-primary-400 flex items-center gap-1">
+                        <span>صفحته</span>
+                        <i class="ph-bold ph-caret-left"></i>
+                    </span>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function renderGroupComparisonChart(sortedSummaries) {
+            const canvas = document.getElementById('groupComparisonChart');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            if (groupComparisonChartInstance) {
+                groupComparisonChartInstance.destroy();
+            }
+
+            const isDark = document.documentElement.classList.contains('dark');
+            const textColor = isDark ? '#cbd5e1' : '#475569';
+            const gridColor = isDark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(148, 163, 184, 0.25)';
+            const primaryHex = getPrimaryHex();
+
+            const labels = sortedSummaries.map(s => `${s.member.avatar} ${s.member.name}`);
+            const weeklyData = sortedSummaries.map(s => s.stats.weekCompleted);
+            const todayData = sortedSummaries.map(s => s.stats.todayCompleted);
+
+            groupComparisonChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels,
+                    datasets: [
+                        {
+                            label: 'إجمالي العادات المنجزة في الأسبوع',
+                            data: weeklyData,
+                            backgroundColor: primaryHex,
+                            borderRadius: 10,
+                            maxBarThickness: 36
+                        },
+                        {
+                            label: `إنجاز اليوم (${DAYS_AR[activeDayIndex]})`,
+                            data: todayData,
+                            backgroundColor: '#f59e0b',
+                            borderRadius: 10,
+                            maxBarThickness: 36
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            rtl: true,
+                            labels: {
+                                color: textColor,
+                                font: { family: 'Noto Naskh Arabic', size: 12, weight: 'bold' }
+                            }
+                        },
+                        tooltip: {
+                            rtl: true,
+                            textDirection: 'rtl',
+                            titleFont: { family: 'Noto Naskh Arabic', size: 14 },
+                            bodyFont: { family: 'Noto Naskh Arabic', size: 13 }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: {
+                                color: textColor,
+                                font: { family: 'Noto Naskh Arabic', size: 13, weight: 'bold' }
+                            },
+                            grid: { display: false }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            suggestedMax: habitTemplates.length * 7,
+                            ticks: {
+                                color: textColor,
+                                font: { family: 'Noto Naskh Arabic', size: 12 }
+                            },
+                            grid: { color: gridColor }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderPersonalDashboard(memberId) {
+            const member = members.find(m => m.id === memberId) || members[0];
+            if (!member) {
+                switchView('admin');
+                return;
+            }
+
+            // Header Info
+            document.getElementById('personalMemberAvatar').textContent = member.avatar || '👤';
+            document.getElementById('personalMemberNameTitle').textContent = `صفحة متابعة: ${member.name}`;
+            document.getElementById('tableMemberSubName').textContent = member.name;
+            updatePinButton(member);
+
+            // Compute Rank among all 10 members
+            const sortedRanks = [...members]
+                .map(m => ({ id: m.id, score: computeMemberSummary(m).weekCompleted }))
+                .sort((a, b) => b.score - a.score);
+            const rankIdx = sortedRanks.findIndex(r => r.id === member.id) + 1;
+            document.getElementById('kpiMemberRankText').innerHTML = `
+                <i class="ph-fill ph-medal"></i>
+                <span>المركز #${rankIdx} من أصل ${members.length} مشاركين</span>
+            `;
+
+            // Highlight active day column header
+            for (let d = 0; d < 7; d++) {
+                const th = document.getElementById(`th-day-${d}`);
+                if (!th) continue;
+                if (d === activeDayIndex) {
+                    th.innerHTML = `<div class="inline-flex flex-col items-center">
+                        <span class="text-primary-600 dark:text-primary-400 font-bold">${DAYS_AR[d]}</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-primary-500 mt-0.5"></span>
+                    </div>`;
+                } else {
+                    th.textContent = DAYS_AR[d];
+                }
+            }
+
+            // Render Member's Weekly Habits Table
+            renderPersonalHabitsTable(member);
+
+            // Update Personal KPIs
+            const summary = computeMemberSummary(member);
+            document.getElementById('kpiTotalHabits').textContent = summary.totalHabits;
+            document.getElementById('kpiLongestStreak').textContent = summary.bestHabitStreak;
+            document.getElementById('kpiBestHabitName').textContent = summary.bestHabitStreak > 0
+                ? `العادة المتصدرة: ${summary.bestHabitName}`
+                : 'ابدأ بتسجيل عاداتك اليوم';
+
+            document.getElementById('kpiWeeklyRate').textContent = `${summary.weekRate}%`;
+            document.getElementById('kpiWeeklyCount').textContent = `(${summary.weekCompleted}/${summary.totalPossibleWeek})`;
+            document.getElementById('kpiWeeklyBar').style.width = `${summary.weekRate}%`;
+
+            document.getElementById('kpiTodayBadge').textContent = DAYS_AR[activeDayIndex];
+            document.getElementById('kpiTodayCompleted').textContent = `${summary.todayCompleted}/${summary.totalHabits}`;
+            document.getElementById('kpiTodayPercent').textContent = `${summary.todayRate}% مكتمل`;
+
+            const statusEl = document.getElementById('kpiTodayStatusText');
+            if (summary.todayCompleted === summary.totalHabits && summary.totalHabits > 0) {
+                statusEl.textContent = 'يوم مثالي! أنجزت جميع أهدافك 🌟';
+            } else if (summary.todayRate >= 50) {
+                statusEl.textContent = 'أداء رائع، اقتربت من العلامة الكاملة!';
+            } else {
+                statusEl.textContent = 'لا يزال أمامك فرصة لإنجاز أهداف اليوم 💪';
+            }
+
+            document.getElementById('donutCenterPercentage').textContent = `${summary.weekRate}%`;
+
+            let perfectDaysCount = 0;
+            if (summary.totalHabits > 0) {
+                for (let d = 0; d < 7; d++) {
+                    const allDone = habitTemplates.every(h => (member.progress[h.id] || [])[d]);
+                    if (allDone) perfectDaysCount++;
+                }
+            }
+            document.getElementById('perfectDaysBadge').textContent = `${perfectDaysCount} أيام مثالية 🌟`;
+
+            renderPersonalDailyMomentumPills(member);
+            updatePersonalCharts(member);
+        }
+
+        function renderPersonalHabitsTable(member) {
+            const tbody = document.getElementById('habitsTableBody');
+            const emptyState = document.getElementById('emptyHabitsState');
+            tbody.innerHTML = '';
+            const mobileList = document.getElementById('habitsMobileList');
+            if (mobileList) mobileList.innerHTML = '';
+
+            const filteredHabits = currentFilter === 'all'
+                ? habitTemplates
+                : habitTemplates.filter(h => h.category === currentFilter);
+
+            if (filteredHabits.length === 0) {
+                emptyState.classList.remove('hidden');
+                return;
+            } else {
+                emptyState.classList.add('hidden');
+            }
+
+            filteredHabits.forEach(habit => {
+                const daysArray = member.progress[habit.id] || [false, false, false, false, false, false, false];
+                const colorObj = AVAILABLE_COLORS.find(c => c.id === habit.color) || AVAILABLE_COLORS[0];
+                const stats = calculateHabitStreaks(daysArray, activeDayIndex);
+                const targetNum = Number(habit.target) || 7;
+                const progressPct = Math.min(100, Math.round((stats.completedCount / targetNum) * 100));
+
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50/90 dark:hover:bg-slate-800/40 transition-colors';
+
+                let daysCellsHtml = '';
+                for (let dayIdx = 0; dayIdx < 7; dayIdx++) {
+                    const isChecked = daysArray[dayIdx];
+                    const isToday = dayIdx === activeDayIndex;
+                    const todayRing = isToday ? 'ring-2 ring-primary-500/40 dark:ring-primary-400/40 ring-offset-2 dark:ring-offset-slate-900' : '';
+
+                    const btnClasses = isChecked
+                        ? `${colorObj.checkBg} text-white shadow-sm`
+                        : `bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-transparent hover:border-primary-400`;
+
+                    daysCellsHtml += `
+                        <td class="py-3.5 px-2 text-center ${isToday ? 'bg-primary-50/40 dark:bg-primary-950/15' : ''}">
+                            <button
+                                type="button"
+                                onclick="toggleMemberHabit('${member.id}', '${habit.id}', ${dayIdx})"
+                                class="day-btn w-10 h-10 rounded-xl border-2 inline-flex items-center justify-center text-lg font-bold ${btnClasses} ${todayRing}">
+                                <i class="ph-bold ph-check ${isChecked ? 'scale-100 opacity-100' : 'scale-50 opacity-0'} transition-all duration-200"></i>
+                            </button>
+                        </td>
+                    `;
+                }
+
+                const displayStreak = stats.maxStreak;
+                const streakBadgeClass = displayStreak >= 3
+                    ? 'bg-amber-50 dark:bg-amber-950/70 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800/80'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700';
+
+                tr.innerHTML = `
+                    <td class="py-4 px-6">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl ${colorObj.bgLight} ${colorObj.bgDark} flex items-center justify-center text-2xl shadow-sm shrink-0">
+                                ${habit.icon}
+                            </div>
+                            <div class="min-w-0">
+                                <p class="font-bold text-slate-900 dark:text-white text-base truncate">${escapeHtml(habit.name)}</p>
+                                <div class="flex items-center gap-2 mt-0.5">
+                                    <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-medium">
+                                        ${escapeHtml(habit.category)}
+                                    </span>
+                                    <span class="text-xs text-slate-400">الهدف: ${targetNum} أيام</span>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                    ${daysCellsHtml}
+                    <td class="py-4 px-4 text-center">
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-bold ${streakBadgeClass}">
+                            <span class="${displayStreak > 0 ? 'flame-active' : 'opacity-40'}">🔥</span>
+                            <span>${displayStreak} ${displayStreak >= 3 && displayStreak <= 10 ? 'أيام' : 'يوم'}</span>
+                        </div>
+                    </td>
+                    <td class="py-4 px-4">
+                        <div class="flex flex-col gap-1">
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="font-bold text-slate-700 dark:text-slate-300">${progressPct}%</span>
+                                <span class="text-slate-400">${stats.completedCount}/${targetNum}</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full rounded-full transition-all duration-500" style="width: ${progressPct}%; background-color: ${colorObj.hex}"></div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="py-4 px-4 text-center">
+                        <div class="flex items-center justify-center gap-1">
+                            <button onclick="openHabitModal('${habit.id}')" title="تعديل العادة" class="p-2 rounded-lg text-slate-400 hover:text-primary-600 hover:bg-primary-50 dark:hover:bg-primary-950/50 transition">
+                                <i class="ph-bold ph-pencil-simple text-base"></i>
+                            </button>
+                            <button onclick="deleteHabit('${habit.id}')" title="حذف العادة" class="p-2 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition">
+                                <i class="ph-bold ph-trash text-base"></i>
+                            </button>
+                        </div>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+                renderPersonalMobileCard(member, habit, daysArray, colorObj, stats, targetNum, progressPct, displayStreak);
+            });
+        }
+
+        function renderPersonalDailyMomentumPills(member) {
+            const container = document.getElementById('dailyMomentumBar');
+            container.innerHTML = '';
+            const totalHabits = habitTemplates.length;
+
+            for (let d = 0; d < 7; d++) {
+                const completedOnDay = habitTemplates.filter(h => (member.progress[h.id] || [])[d]).length;
+                const isPerfect = totalHabits > 0 && completedOnDay === totalHabits;
+                const isActiveDay = d === activeDayIndex;
+
+                const pill = document.createElement('div');
+                pill.className = `p-2 rounded-xl text-center border transition-all ${
+                    isActiveDay
+                        ? 'bg-primary-50/90 dark:bg-primary-950/50 border-primary-300 dark:border-primary-700'
+                        : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200/60 dark:border-slate-800'
+                }`;
+
+                pill.innerHTML = `
+                    <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400">${DAYS_AR[d]}</p>
+                    <p class="text-sm font-bold mt-0.5 ${isPerfect ? 'text-primary-600 dark:text-primary-400' : 'text-slate-800 dark:text-slate-200'}">
+                        ${completedOnDay}/${totalHabits}
+                    </p>
+                `;
+                container.appendChild(pill);
+            }
+        }
+
+        function updatePersonalCharts(member) {
+            const isDark = document.documentElement.classList.contains('dark');
+            const textColor = isDark ? '#cbd5e1' : '#475569';
+            const gridColor = isDark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(148, 163, 184, 0.25)';
+            const primaryHex = getPrimaryHex();
+
+            const totalHabits = habitTemplates.length;
+            const dailyCompletedCounts = [];
+            const cumulativeStreakMomentum = [];
+
+            let runningMomentum = 0;
+            for (let d = 0; d < 7; d++) {
+                const count = habitTemplates.filter(h => (member.progress[h.id] || [])[d]).length;
+                dailyCompletedCounts.push(count);
+
+                if (totalHabits > 0 && count >= Math.ceil(totalHabits * 0.5)) {
+                    runningMomentum += count;
+                } else {
+                    runningMomentum = count;
+                }
+                cumulativeStreakMomentum.push(runningMomentum);
+            }
+
+            const ctxMomentum = document.getElementById('weeklyMomentumChart').getContext('2d');
+            if (momentumChartInstance) {
+                momentumChartInstance.destroy();
+            }
+
+            momentumChartInstance = new Chart(ctxMomentum, {
+                type: 'bar',
+                data: {
+                    labels: DAYS_AR,
+                    datasets: [
+                        {
+                            type: 'line',
+                            label: 'زخم السلسلة التراكمي 🔥',
+                            data: cumulativeStreakMomentum,
+                            borderColor: '#f59e0b',
+                            backgroundColor: 'rgba(245, 158, 11, 0.15)',
+                            borderWidth: 3,
+                            pointBackgroundColor: '#f59e0b',
+                            pointBorderColor: isDark ? '#0f172a' : '#ffffff',
+                            pointBorderWidth: 2,
+                            pointRadius: 5,
+                            tension: 0.35,
+                            yAxisID: 'y1'
+                        },
+                        {
+                            type: 'bar',
+                            label: 'العادات المكتملة يومياً',
+                            data: dailyCompletedCounts,
+                            backgroundColor: primaryHex,
+                            borderRadius: 10,
+                            maxBarThickness: 42,
+                            yAxisID: 'y'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            rtl: true,
+                            textDirection: 'rtl',
+                            titleFont: { family: 'Noto Naskh Arabic', size: 14 },
+                            bodyFont: { family: 'Noto Naskh Arabic', size: 13 }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: textColor, font: { family: 'Noto Naskh Arabic', size: 13, weight: 'bold' } },
+                            grid: { display: false }
+                        },
+                        y: {
+                            type: 'linear',
+                            position: 'right',
+                            beginAtZero: true,
+                            suggestedMax: Math.max(totalHabits, 4),
+                            ticks: { stepSize: 1, color: textColor, font: { family: 'Noto Naskh Arabic', size: 12 } },
+                            grid: { color: gridColor }
+                        },
+                        y1: {
+                            type: 'linear',
+                            position: 'left',
+                            beginAtZero: true,
+                            grid: { drawOnChartArea: false },
+                            ticks: { color: '#f59e0b', font: { family: 'Noto Naskh Arabic', size: 11 } }
+                        }
+                    }
+                }
+            });
+
+            const totalChecksDone = dailyCompletedCounts.reduce((a, b) => a + b, 0);
+            const totalPossible = Math.max(1, totalHabits * 7);
+            const remainingChecks = Math.max(0, totalPossible - totalChecksDone);
+
+            const ctxDonut = document.getElementById('overallDonutChart').getContext('2d');
+            if (donutChartInstance) {
+                donutChartInstance.destroy();
+            }
+
+            donutChartInstance = new Chart(ctxDonut, {
+                type: 'doughnut',
+                data: {
+                    labels: ['أهداف مكتملة', 'أهداف متبقية'],
+                    datasets: [{
+                        data: [totalChecksDone, remainingChecks],
+                        backgroundColor: [primaryHex, isDark ? '#1e293b' : '#f1f5f9'],
+                        borderColor: isDark ? '#0f172a' : '#ffffff',
+                        borderWidth: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '74%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            rtl: true,
+                            labels: { color: textColor, font: { family: 'Noto Naskh Arabic', size: 12 }, usePointStyle: true }
+                        }
+                    }
+                }
+            });
+        }
+
+        function toggleMemberHabit(memberId, habitId, dayIndex) {
+            if (!ensureUnlocked(memberId, () => toggleMemberHabit(memberId, habitId, dayIndex))) return;
+            const member = members.find(m => m.id === memberId);
+            const habit = habitTemplates.find(h => h.id === habitId);
+            if (!member || !habit) return;
+
+            if (!Array.isArray(member.progress[habitId])) {
+                member.progress[habitId] = [false, false, false, false, false, false, false];
+            }
+
+            member.progress[habitId][dayIndex] = !member.progress[habitId][dayIndex];
+            saveState();
+            renderApp();
+
+            const statusMsg = member.progress[habitId][dayIndex]
+                ? `سجّل ${member.name} إنجاز «${habit.shortName || habit.name}» (${DAYS_AR[dayIndex]}) 🔥`
+                : `تم إلغاء تسجيل «${habit.shortName || habit.name}» لـ ${member.name}`;
+            showToast(statusMsg);
+        }
+
+        function markAllTodayForCurrentMember() {
+            const member = members.find(m => m.id === currentView);
+            if (!member) return;
+            if (!ensureUnlocked(member.id, () => markAllTodayForCurrentMember())) return;
+
+            habitTemplates.forEach(h => {
+                if (!Array.isArray(member.progress[h.id])) {
+                    member.progress[h.id] = [false, false, false, false, false, false, false];
+                }
+                member.progress[h.id][activeDayIndex] = true;
+            });
+
+            saveState();
+            renderApp();
+            showToast(`ما شاء الله! تم إتمام جميع عادات اليوم لـ ${member.name} 🌟`);
+        }
+
+        function changeActiveDay(dayValue) {
+            activeDayIndex = parseInt(dayValue, 10) || 0;
+            renderApp();
+            showToast(`تم تغيير اليوم النشط إلى ${DAYS_AR[activeDayIndex]}`);
+        }
+
+        function setFilter(category) {
+            currentFilter = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all';
+            });
+            const activeBtn = document.getElementById(`filter-${category}`);
+            if (activeBtn) {
+                activeBtn.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-primary-600 text-white shadow-sm transition-all';
+            }
+            if (currentView !== 'admin') {
+                const member = members.find(m => m.id === currentView);
+                if (member) renderPersonalHabitsTable(member);
+            }
+        }
+
+        // Single Member Add/Edit Modal
+        function openMemberModal(memberId = null) {
+            const modal = document.getElementById('memberModal');
+            const editIdInput = document.getElementById('editMemberId');
+            const nameInput = document.getElementById('memberNameInput');
+
+            if (memberId) {
+                const m = members.find(x => x.id === memberId);
+                if (!m) return;
+                editIdInput.value = m.id;
+                nameInput.value = m.name;
+                selectedAvatar = m.avatar || AVAILABLE_AVATARS[0];
+            } else {
+                editIdInput.value = '';
+                nameInput.value = '';
+                selectedAvatar = AVAILABLE_AVATARS[members.length % AVAILABLE_AVATARS.length];
+            }
+
+            renderAvatarPicker();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => nameInput.focus(), 100);
+        }
+
+        function openEditCurrentMemberName() {
+            if (currentView !== 'admin') {
+                openMemberModal(currentView);
+            }
+        }
+
+        function closeMemberModal() {
+            const modal = document.getElementById('memberModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function renderAvatarPicker() {
+            const container = document.getElementById('avatarPickerContainer');
+            container.innerHTML = '';
+            AVAILABLE_AVATARS.forEach(av => {
+                const isSelected = av === selectedAvatar;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => {
+                    selectedAvatar = av;
+                    renderAvatarPicker();
+                };
+                btn.className = `h-11 rounded-xl text-xl flex items-center justify-center border-2 transition-all ${
+                    isSelected
+                        ? 'border-primary-500 bg-primary-50 dark:bg-primary-950/60 scale-105'
+                        : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800'
+                }`;
+                btn.textContent = av;
+                container.appendChild(btn);
+            });
+        }
+
+        function saveMemberForm(event) {
+            event.preventDefault();
+            const editId = document.getElementById('editMemberId').value;
+            const name = document.getElementById('memberNameInput').value.trim();
+            if (!name) return;
+
+            if (editId) {
+                const member = members.find(m => m.id === editId);
+                if (member) {
+                    member.name = name;
+                    member.avatar = selectedAvatar;
+                    showToast(`تم تحديث اسم المشارك إلى «${name}»`);
+                }
+            } else {
+                const newMember = {
+                    id: 'm-' + Date.now(),
+                    name,
+                    avatar: selectedAvatar,
+                    progress: {}
+                };
+                members.push(newMember);
+                ensureMemberProgressIntegrity();
+                showToast(`تمت إضافة «${name}» إلى المجموعة بنجاح`);
+            }
+
+            saveState();
+            closeMemberModal();
+            renderApp();
+        }
+
+        // Bulk Edit All 10 Member Names
+        function openBulkNamesModal() {
+            const modal = document.getElementById('bulkNamesModal');
+            const container = document.getElementById('bulkNamesInputsContainer');
+            container.innerHTML = '';
+
+            members.forEach((m, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-center gap-3';
+                row.innerHTML = `
+                    <span class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-base font-bold shrink-0">${idx + 1}</span>
+                    <span class="text-xl shrink-0">${m.avatar || '👤'}</span>
+                    <input type="text" data-member-id="${m.id}" value="${escapeHtml(m.name)}" required
+                        class="bulk-name-input w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500">
+                `;
+                container.appendChild(row);
+            });
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBulkNamesModal() {
+            const modal = document.getElementById('bulkNamesModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveBulkNamesForm(event) {
+            if (event) event.preventDefault();
+            const inputs = document.querySelectorAll('.bulk-name-input');
+            inputs.forEach(input => {
+                const mId = input.getAttribute('data-member-id');
+                const val = input.value.trim();
+                const member = members.find(m => m.id === mId);
+                if (member && val) {
+                    member.name = val;
+                }
+            });
+
+            saveState();
+            closeBulkNamesModal();
+            renderApp();
+            showToast('تم تحديث أسماء المشاركين بنجاح ✅');
+        }
+
+        // Shared Habit Modal Functions
+        function renderModalPickers() {
+            const iconContainer = document.getElementById('iconPickerContainer');
+            iconContainer.innerHTML = '';
+            AVAILABLE_ICONS.forEach(icon => {
+                const isSelected = icon === selectedIcon;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => {
+                    selectedIcon = icon;
+                    renderModalPickers();
+                };
+                btn.className = `h-11 rounded-xl text-xl flex items-center justify-center border-2 transition-all ${
+                    isSelected
+                        ? 'border-primary-500 bg-primary-50 dark:bg-primary-950/60 scale-105'
+                        : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800'
+                }`;
+                btn.textContent = icon;
+                iconContainer.appendChild(btn);
+            });
+
+            const colorContainer = document.getElementById('colorPickerContainer');
+            colorContainer.innerHTML = '';
+            AVAILABLE_COLORS.forEach(color => {
+                const isSelected = color.id === selectedColor;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => {
+                    selectedColor = color.id;
+                    renderModalPickers();
+                };
+                btn.className = `w-9 h-9 rounded-full flex items-center justify-center transition-transform ${
+                    isSelected ? 'scale-110 ring-2 ring-offset-2 ring-slate-900 dark:ring-white' : 'opacity-75 hover:opacity-100'
+                }`;
+                btn.style.backgroundColor = color.hex;
+                btn.innerHTML = isSelected ? '<i class="ph-bold ph-check text-white text-sm"></i>' : '';
+                colorContainer.appendChild(btn);
+            });
+        }
+
+        function openHabitModal(habitId = null) {
+            const modal = document.getElementById('habitModal');
+            const editIdInput = document.getElementById('editHabitId');
+            const nameInput = document.getElementById('habitNameInput');
+            const categoryInput = document.getElementById('habitCategoryInput');
+            const targetInput = document.getElementById('habitTargetInput');
+
+            if (habitId) {
+                const habit = habitTemplates.find(h => h.id === habitId);
+                if (!habit) return;
+                editIdInput.value = habit.id;
+                nameInput.value = habit.name;
+                categoryInput.value = habit.category;
+                targetInput.value = String(habit.target || 7);
+                selectedIcon = habit.icon;
+                selectedColor = habit.color;
+            } else {
+                editIdInput.value = '';
+                nameInput.value = '';
+                categoryInput.value = 'عبادات';
+                targetInput.value = '7';
+                selectedIcon = AVAILABLE_ICONS[0];
+                selectedColor = AVAILABLE_COLORS[0].id;
+            }
+
+            renderModalPickers();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => nameInput.focus(), 100);
+        }
+
+        function closeHabitModal() {
+            const modal = document.getElementById('habitModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveHabitForm(event) {
+            event.preventDefault();
+            const editId = document.getElementById('editHabitId').value;
+            const name = document.getElementById('habitNameInput').value.trim();
+            const category = document.getElementById('habitCategoryInput').value;
+            const target = parseInt(document.getElementById('habitTargetInput').value, 10) || 7;
+
+            if (!name) return;
+
+            if (editId) {
+                const habit = habitTemplates.find(h => h.id === editId);
+                if (habit) {
+                    habit.name = name;
+                    habit.shortName = name.split(' ').slice(0, 2).join(' ');
+                    habit.category = category;
+                    habit.target = target;
+                    habit.icon = selectedIcon;
+                    habit.color = selectedColor;
+                    showToast(`تم تحديث عادة «${name}» لجميع المشاركين`);
+                }
+            } else {
+                const newHabit = {
+                    id: 'habit-' + Date.now(),
+                    name,
+                    shortName: name.split(' ').slice(0, 2).join(' '),
+                    category,
+                    icon: selectedIcon,
+                    color: selectedColor,
+                    target
+                };
+                habitTemplates.push(newHabit);
+                ensureMemberProgressIntegrity();
+                showToast(`تمت إضافة عادة «${name}» لجدول جميع المشاركين`);
+            }
+
+            saveState();
+            closeHabitModal();
+            renderApp();
+        }
+
+        function deleteHabit(habitId) {
+            const habit = habitTemplates.find(h => h.id === habitId);
+            if (!habit) return;
+            habitTemplates = habitTemplates.filter(h => h.id !== habitId);
+            saveState();
+            renderApp();
+            showToast(`تم حذف عادة «${habit.name}»`);
+        }
+
+        // Reset & Theme Controls
+        function openResetModal() {
+            const modal = document.getElementById('resetModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeResetModal() {
+            const modal = document.getElementById('resetModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function clearCurrentWeekChecks() {
+            members.forEach(m => {
+                habitTemplates.forEach(h => {
+                    m.progress[h.id] = [false, false, false, false, false, false, false];
+                });
+            });
+            saveState();
+            closeResetModal();
+            renderApp();
+            showToast('تم تصفير علامات الأسبوع لجميع المشاركين');
+        }
+
+        function restoreDefaultState() {
+            initDefaultData();
+            saveState();
+            closeResetModal();
+            renderApp();
+            showToast('تمت استعادة البيانات الافتراضية للـ 10 أشخاص');
+        }
+
+        function toggleTheme() {
+            const htmlEl = document.documentElement;
+            const isDark = htmlEl.classList.toggle('dark');
+            localStorage.setItem(DARK_MODE_KEY, isDark ? 'dark' : 'light');
+            updateThemeIcon(isDark);
+            renderApp();
+        }
+
+        function updateThemeIcon(isDark) {
+            const icon = document.getElementById('themeIcon');
+            if (!icon) return;
+            icon.className = isDark ? 'ph-fill ph-sun text-xl' : 'ph-fill ph-moon text-xl';
+        }
+
+        let toastTimeout = null;
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            const msgEl = document.getElementById('toastMessage');
+            msgEl.textContent = message;
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 2600);
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            initPWAFeatures();
+            loadState();
+            renderApp();
+        });
+    </script>
+</body>
+</html>
